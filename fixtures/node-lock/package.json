@@ -1,0 +1,6 @@
+{
+  "name": "@agilecustoms/release-test",
+  "version": "1.2.3",
+  "private": true,
+  "description": "release scenario tests"
+}

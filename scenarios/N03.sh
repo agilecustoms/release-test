@@ -1,0 +1,2 @@
+setup() { maint_setup; git checkout -q --detach v2.1.0; commit "fix: m2"; workflow; push main; wait_run; git checkout -q --detach v1.5.5; commit "fix: m"; workflow; push 1.x.x; wait_run; }
+check() { expect_conclusion success; local l; l=$(gh release view -R $REPO --json tagName --jq .tagName 2>/dev/null); [ "$l" = v2.1.1 ] && ok "GH latest stays v2.1.1" || bad "GH latest release is $l after maintenance v1.5.6"; }

@@ -1,0 +1,2 @@
+setup() { new_history; fixture python; printf '\n[tool.other]\nversion = "9.9.9"\n' >> pyproject.toml; git add -A; git commit -qm "other version"; commit "fix: a"; workflow; push main; wait_run; }
+check() { expect_conclusion success; local n; n=$(git show origin/main:pyproject.toml | grep -c '^version = "1.2.4"'); [ "$n" = 1 ] && ok "only project.version" || bad "$n lines rewritten to 1.2.4 (tool.other.version overwritten)"; }

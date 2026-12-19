@@ -1,0 +1,6 @@
+[project]
+name = "release-test"
+version = "1.2.3"
+description = "release scenario tests"
+requires-python = ">=3.12"
+dependencies = []

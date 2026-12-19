@@ -1,0 +1,2 @@
+setup() { new_history; fixture node; fixture java; fixture uv; commit "feat!: x"; workflow; push next; wait_run; }
+check() { expect_conclusion success; expect_file package.json '"version": "2.0.0-beta.1"'; expect_file pom.xml '<version>2.0.0-beta.1</version>'; expect_file pyproject.toml 'version = "2.0.0-beta.1"'; note "uv.lock: $(git show origin/next:uv.lock | grep -m1 -A1 'name = "release-test"' | tail -1) (PEP 440 normalizes to 2.0.0b1?)"; }

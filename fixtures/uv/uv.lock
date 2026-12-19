@@ -1,0 +1,8 @@
+version = 1
+revision = 5
+requires-python = ">=3.12"
+
+[[package]]
+name = "release-test"
+version = "1.2.3"
+source = { virtual = "." }
