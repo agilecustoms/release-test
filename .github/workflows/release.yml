@@ -1,0 +1,21 @@
+name: Release
+on:
+  pull_request_target:
+jobs:
+  Release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: release
+        uses: agilecustoms/release@next
+        with:
+          app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+          app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+      - name: Outputs
+        if: always()
+        run: echo "OUT version=${{ steps.release.outputs.version }} git-tag=${{ steps.release.outputs.git-tag }}"
