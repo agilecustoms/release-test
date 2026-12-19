@@ -1,0 +1,2 @@
+setup() { new_history; commit "fix: one"; workflow; push main; wait_run; continue_on main; commit "fix: two"; push main; wait_run; }
+check() { expect_conclusion success; local b; b=$(gh release view -R $REPO v1.2.5 --json body --jq .body); echo "$b" | grep -q 'Release version' && bad "release commit in notes" || ok "release commit not in notes"; echo "$b" | grep -q 'one' && bad "previous commit in notes" || ok "only new commits"; }

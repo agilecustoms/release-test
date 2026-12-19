@@ -1,0 +1,2 @@
+setup() { new_history; B=$(git rev-parse HEAD); push_only main; commit "feat!: v2"; workflow; push next; wait_run; git checkout -q --detach origin/next; commit "fix: on top"; push main; wait_run; }
+check() { expect_conclusion success; note "main after ff of next + fix: head $(head_msg); notes: $(gh release view -R $REPO "$(gh release list -R $REPO --json tagName,isPrerelease --jq '[.[]|select(.isPrerelease|not)][0].tagName')" --json body --jq .body | grep -E '^\*' | cut -c1-40 | tr '\n' '|')"; }

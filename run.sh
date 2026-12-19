@@ -13,7 +13,7 @@ for id in "$@"; do
     setup
     check
     declare -F cleanup >/dev/null && cleanup
-    status=pass
+    status=${COVERED_STATUS:-pass}
     [ ${#FAILS[@]} -gt 0 ] && status=fail
     msg="$(IFS='; '; echo "${FAILS[*]}${FAILS[*]:+; }${NOTES[*]}")"
     [ -n "${RUN_URL:-}" ] && msg="[run]($RUN_URL) $msg"
