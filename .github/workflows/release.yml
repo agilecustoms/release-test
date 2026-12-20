@@ -1,0 +1,29 @@
+name: Release
+on:
+  push:
+    branches-ignore: [harness]
+  workflow_dispatch:
+jobs:
+  Release:
+    runs-on: ubuntu-slim
+    environment: release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: echo "NPM-VERSION $(npm -v)"
+      - id: release
+        uses: agilecustoms/release@next
+        with:
+          app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+          app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          npm-publish: true
+      - name: Outputs
+        if: always()
+        run: echo "OUT version=${{ steps.release.outputs.version }} git-tag=${{ steps.release.outputs.git-tag }}"
