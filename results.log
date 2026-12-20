@@ -452,3 +452,10 @@
 2026-12-20 13:49:52 X91 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50665469344) npm fails first: result failure, error: Process completed with exit code 1.
 2026-12-20 14:06:29 X69 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50667123985) attempt 1: failure, npm '1.1797793469.1', S3 keys of 1.1797793469.1: 1, ECR '', tag ''; attempt 2: success
 2026-12-20 14:07:21 X92 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50667372367) run 1 (https://github.com/agilecustoms/release-test/actions/runs/50667358936): failure, run 2: failure, npm published '1.1797793598.1', head: fix: b
+2026-12-20 14:19:24 X92 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50668632624) run 1 (https://github.com/agilecustoms/release-test/actions/runs/50668618804): failure, run 2: failure, npm published '1.1797794299.1', head: fix: b
+2026-12-20 14:21:57 P14 pass covered in tt-gc-test (the sandbox has no GCP): Z01, Z02 push image tags to Artifact Registry, Z04 stops before publishing
+2026-12-20 14:22:00 A05 pass not reachable: a pull_request_target run ends in startup_failure before any step (GitHub), the action's check is a second line; nothing is released
+2026-12-20 14:22:50 P15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50669022366) 
+2026-12-20 14:23:51 P16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50669120834) 
+2026-12-20 14:24:27 P17 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50669237866) conclusion failure, expected success;npm published: '', expected 1.1797794639.1;log lacks /Publishing to https://registry.npmjs.org/ with tag 1.x.x /; npm tag: 
+2026-12-20 14:25:21 P19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50669295176) NPM-VERSION 10.9.9, error: code ENEEDAUTH

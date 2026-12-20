@@ -1,0 +1,33 @@
+[14:21:52] === P14
+[14:21:57] note: covered in tt-gc-test (the sandbox has no GCP): Z01, Z02 push image tags to Artifact Registry, Z04 stops before publishing
+[14:21:57] === P14: pass
+[14:21:57] === A05
+[14:22:00] note: not reachable: a pull_request_target run ends in startup_failure before any step (GitHub), the action's check is a second line; nothing is released
+[14:22:00] === A05: pass
+[14:22:00] === P15
+[14:22:49] run 50669022366: success
+[14:22:50] ok: conclusion success
+[14:22:50] ok: npm published 1.1797794523.1
+[14:22:50] ok: log /Publishing to https://registry.npmjs.org/ with tag latest /
+[14:22:50] === P15: pass
+[14:22:50] === P16
+[14:23:50] run 50669120834: success
+[14:23:51] ok: conclusion success
+[14:23:51] ok: npm published 1.1797794578.1-beta.1
+[14:23:51] ok: log /Publishing to https://registry.npmjs.org/ with tag next /
+[14:23:51] === P16: pass
+[14:23:51] === P17
+[14:24:26] run 50669237866: failure
+[14:24:27] note: npm tag: 
+[14:24:27] FAIL: conclusion failure, expected success
+[14:24:27] FAIL: npm published: '', expected 1.1797794639.1
+[14:24:27] FAIL: log lacks /Publishing to https://registry.npmjs.org/ with tag 1.x.x /
+[14:24:27] === P17: fail
+[14:24:27] === P19
+[14:25:20] run 50669295176: failure
+[14:25:21] note: NPM-VERSION 10.9.9, error: code ENEEDAUTH
+[14:25:21] ok: conclusion failure
+[14:25:21] ok: npm published 
+[14:25:21] ok: no release commit
+[14:25:21] ok: no tag
+[14:25:21] === P19: pass
