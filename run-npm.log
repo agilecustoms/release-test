@@ -1,0 +1,40 @@
+[13:04:59] === X65
+[13:05:43] run 50660734200: failure
+[13:05:43] note: update-version-in-manifest false: result failure, release v1.1797789907.1, package.json 1.1797789907.0, npm published '', error: Process completed with exit code 1.
+[13:05:43] FAIL: npm published: '', expected 1.1797789907.1
+[13:05:43] === X65: fail
+[13:05:43] === X66
+[13:06:27] run 50660814324: failure
+[13:06:27] FAIL: conclusion failure, expected success
+[13:06:27] FAIL: npm published: '', expected 2.1797789949.0
+[13:06:27] FAIL: package.json lacks /"version": "2.1797789949.0"/
+[13:06:27] FAIL: v2.1797789949.0 () not on origin/main (9adfc625baaa5fe32cd376a03f5ebdb50dfaa057)
+[13:06:27] === X66: fail
+[13:06:27] === X67
+[13:07:19] run 50660892787: failure
+[13:07:20] note: renamed package: result failure, npm published '', error: Process completed with exit code 1.
+[13:07:20] ok: conclusion failure
+[13:07:20] ok: no release commit
+[13:07:20] ok: no tag v1.1797789993.1
+[13:07:20] FAIL: published @agilecustoms/release-test-x67
+[13:07:20] === X67: fail
+[13:07:20] === X68
+[13:08:27] run 50660995373: failure
+[13:08:28] FAIL: conclusion failure, expected success
+[13:08:28] FAIL: npm published: '', expected 1.1797790050.1
+[13:08:29] ok: S3 1.1797790050.1
+[13:08:29] ok: ECR 1.1797790050.1
+[13:08:30] ok: CodeArtifact 1.1797790050.1
+[13:08:30] FAIL: head commit: add release workflow
+[13:08:33] === X68: fail
+[13:08:33] === X69
+[13:09:28] run 50661122129: failure
+[13:10:16] rerun 50661122129: failure
+[13:10:17] note: attempt 1: failure, ECR tags '1 1.1797790121 1.1797790121.1 latest', tag v1.1797790121.1 ''; attempt 2: failure
+[13:10:17] ok: attempt 1 failed
+[13:10:17] ok: no git tag after attempt 1
+[13:10:17] FAIL: conclusion failure, expected success
+[13:10:17] FAIL: npm published: '', expected 1.1797790121.1
+[13:10:17] ok: ECR 1.1797790121.1
+[13:10:17] FAIL: head commit: add release workflow
+[13:10:19] === X69: fail

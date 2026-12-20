@@ -255,3 +255,22 @@ block_release() {
   gh release create -R $REPO "$1" --target side-block --notes "blocker" >/dev/null
   git checkout -q --detach "$here"
 }
+
+# --- npm: public package @agilecustoms/release-test, trusted publishing from workflow release.yml, environment release
+# (infrastructure-core docs/npmjs.md). npm never takes a version twice and keeps every version public:
+# npm_history starts a history at a version unique per run, NPM_BASE=1.<epoch seconds>.0, tag v$NPM_BASE
+NPM_PKG=@agilecustoms/release-test
+NPM_WITH='npm-publish: true'
+npm_history() {
+  NPM_BASE="1.$(date +%s).0"
+  new_history "v$NPM_BASE"
+  local url="git+https://github.com/agilecustoms/release-test.git"
+  printf '{\n  "name": "%s",\n  "version": "%s",\n  "repository": { "type": "git", "url": "%s" },\n  "publishConfig": { "access": "public" }\n}\n' \
+    "$NPM_PKG" "$NPM_BASE" "$url" > package.json
+  git add -A; git commit -qm "npm package $NPM_BASE"
+}
+# npm_patch: the patch release after NPM_BASE
+npm_patch() { echo "$NPM_BASE" | awk -F. '{print $1 "." $2 "." $3 + 1}'; }
+# the registry shows a new version up to ~10 min later: what was published is read from the npm output in the run log
+npm_published() { echo "$RUN_LOG" | grep -oE "\+ $NPM_PKG@[^ ]+" | sed "s/.*@//" | sort -u | xargs; }
+expect_npm_published() { local p; p=$(npm_published); [ "$p" = "$1" ] && ok "npm published $1" || bad "npm published: '${p}', expected $1"; }
