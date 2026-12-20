@@ -1,0 +1,42 @@
+[22:46:09] === C01
+[22:46:52] run 50577319039: success
+[22:46:53] ok: conclusion success
+[22:46:54] ok: tags: latest v1 v1.2 v1.2.3 v1.2.4
+[22:46:54] ok: no GH release
+[22:46:54] ok: CHANGELOG.md absent
+[22:46:54] note: head: add release workflow
+[22:46:54] === C01: pass
+[22:46:54] === C02
+[22:47:39] run 50577384461: success
+[22:47:45] ok: conclusion success
+[22:47:45] ok: tags: latest v1 v1.2 v1.2.3 v1.3 v1.3.0
+[22:47:46] ok: no GH release
+[22:47:46] ok: CHANGELOG.md absent
+[22:47:46] note: head: add release workflow
+[22:47:46] === C02: pass
+[22:47:46] === C08
+[22:48:31] run 50577455533: success
+[22:48:32] ok: conclusion success
+[22:48:33] note: head: add release workflow tags: latest v1 v1.2 v1.2.3 v1.2.4
+[22:48:33] === C08: pass
+[22:48:33] === G08
+[22:49:18] run 50577519172: success
+[22:49:19] ok: conclusion success
+[22:49:19] ok: CHANGELOG.md absent
+[22:49:19] === G08: pass
+[22:49:19] === G10
+[22:50:03] run 50577579818: success
+[22:50:04] ok: conclusion success
+[22:50:04] ok: docs/change log.md has /1\.2\.4/
+[22:50:04] === G10: pass
+[22:50:04] === L07
+[22:51:01] run 50577646524: success
+[22:51:02] ok: conclusion success
+[22:51:02] ok: only project.version
+[22:51:02] === L07: pass
+[22:51:02] === N03
+[22:51:51] run 50577734894: success
+[22:52:26] run 50577783481: success
+[22:52:27] ok: conclusion success
+[22:52:27] ok: GH latest stays v2.1.1
+[22:52:27] === N03: pass

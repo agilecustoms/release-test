@@ -40,3 +40,396 @@
 2026-12-19 17:25:20 H13 pass 
 2026-12-19 17:25:23 A05 pass 
 2026-12-19 17:26:12 B23 pass 
+2026-12-19 17:26:42 A05 blocked 
+2026-12-19 17:27:20 B01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50547783078) 
+2026-12-19 17:28:05 B02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50547854759) 
+2026-12-19 17:28:51 B03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50547924861) 
+2026-12-19 17:29:39 B04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50547994898) 
+2026-12-19 17:30:26 B05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548070701) 
+2026-12-19 17:31:15 B06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548165589) 
+2026-12-19 17:32:02 B07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548250406) 
+2026-12-19 17:32:51 B08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548337443) 
+2026-12-19 17:33:38 B09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548417633) 
+2026-12-19 17:34:25 B10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548500143) 
+2026-12-19 17:35:12 B11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548580548) 
+2026-12-19 17:35:57 B12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548661573) 
+2026-12-19 17:36:45 B13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548737990) result: success, head: Release version v1.3.0 [skip ci];notes: v1.3.0 2 of 2 shown
+2026-12-19 17:37:32 B14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548811248) result: failure, head: add release workflow
+2026-12-19 17:38:17 B15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50548881034) 
+2026-12-19 17:39:14 B16 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50548956812) log has /Merge pull request/; 
+2026-12-19 17:40:01 B17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549045266) 
+2026-12-19 17:40:49 B18 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549124023) result: failure head: add release workflow tags: latest v1 v1.2 v1.2.3
+2026-12-19 17:42:01 B19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549222859) 
+2026-12-19 17:43:02 B20 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50549326767) head commit: Release version v1.0.0 [skip ci]; tags: latest v1 v1.0 v1.0.0 v1.2 v1.2.3 v1.5.0
+2026-12-19 17:43:51 B21 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549422311) 
+2026-12-19 17:44:39 B22 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549497908) 
+2026-12-19 17:45:34 B23 pass 
+2026-12-19 17:46:20 C01 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50549664132) conclusion failure, expected success;tags: got [latest v1 v1.2 v1.2.3], expected [latest v1 v1.2 v1.2.3 v1.2.4]; head: add release workflow
+2026-12-19 17:47:06 C02 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50549738047) conclusion failure, expected success;tags: got [latest v1 v1.2 v1.2.3], expected [latest v1 v1.2 v1.2.3 v1.3 v1.3.0]; head: add release workflow
+2026-12-19 17:47:51 C03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549810445) 
+2026-12-19 17:48:39 C04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549885660) default-minor + fix: gives v1.2.4 (docs: 'if no conventional commits' -> expect v1.2.4)
+2026-12-19 17:49:26 C05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50549958571) 
+2026-12-19 17:50:14 C06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550030692) 
+2026-12-19 17:51:09 C07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550101499) result success tags: latest v1 v1.0 v1.0.0
+2026-12-19 17:51:56 C08 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50550198560) conclusion failure, expected success; head: add release workflow tags: latest v1 v1.2 v1.2.3
+2026-12-19 17:52:41 C09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550269906) no commits since v1.2.3: result failure, tags: latest v1 v1.2 v1.2.3
+2026-12-19 17:53:38 D01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550339486) head: add release workflow; gh releases: 
+2026-12-19 17:54:25 D02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550430287) head: add release workflow; gh releases: 
+2026-12-19 17:55:12 D03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550503952) head: add release workflow; gh releases: 
+2026-12-19 17:56:09 D04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550579889) result success tags: latest v1 v1.2 v1.2.3 v1.2.3.4 err: 
+2026-12-19 17:56:48 D05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550668604) result success tags: latest v1 v1.2 v1.2.3 v2026-12-19 err: 
+2026-12-19 17:57:34 D06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550728520) tags: latest v1 v1.2 v1.2.3 v2.0.0-beta.1 (docs: no floating versions, only the channel tag)
+2026-12-19 17:58:18 D07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550796865) result success; v1.2.3 now on release commit: 5d0761f vs head 5d0761f
+2026-12-19 17:59:04 D08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550864576) lower than last: result success tags: latest v1 v1.0 v1.0.0 v1.2 v1.2.3; v1 at 49d07de head 49d07de, latest at 49d07de
+2026-12-19 17:59:50 D09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50550933303) result success tags: latest v1 v1.2 v1.2.3 v1.5 v1.5.0
+2026-12-19 18:00:25 D10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551005434) 
+2026-12-19 18:01:16 D11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551075142) result success tags: latest v1 v1.0 v1.0.0;id v1.2 v1.2.3 err: 
+2026-12-19 18:02:03 D12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551175762) 
+2026-12-19 18:02:52 D13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551259625) out of range explicit on 1.x.x: result success tags: latest v1 v1.2 v1.2.3 v2 v2.0 v2.0.0; v2.0.0 at e8e328f, 1.x.x head e8e328f
+2026-12-19 18:03:40 D14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551339787) tags: latest v1 v1.2 v1.2.3 v2.0.0-beta.5; notes ref: 0 entries; releases: 
+2026-12-19 18:04:26 E01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551421486) 
+2026-12-19 18:05:14 E02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551500368) tags latest r1 r1.0 r1.0.0 v1 v1.2 v1.2.3
+2026-12-19 18:06:02 E03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551588955) tags latest r1 r1.0 r1.0.0 v1 v1.2 v1.2.3
+2026-12-19 18:06:50 E04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551668964) tags file-1 file-1.0 file-1.0.0 latest v1 v1.2 v1.2.3
+2026-12-19 18:07:58 E05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551751843) 
+2026-12-19 18:08:56 E06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551865395) notes: 
+2026-12-19 18:09:44 E07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50551961813) 
+2026-12-19 18:10:30 E08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552034294) 
+2026-12-19 18:11:15 E09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552113728) 
+2026-12-19 18:11:59 E10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552192280) 
+2026-12-19 18:12:56 E11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552265388) 
+2026-12-19 18:13:42 E12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552356404) 
+2026-12-19 18:14:35 E13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552423815) 
+2026-12-19 18:15:09 E14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552506842) 
+2026-12-19 18:16:14 E15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552564152) result success tags latest v1 v1.2 v1.2.3 v1.2.4; warning about .release.yaml: 0
+2026-12-19 18:17:25 E16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552677190) 
+2026-12-19 18:18:24 E17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552791531) 
+2026-12-19 18:19:27 E18 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552892302) 
+2026-12-19 18:20:26 E19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50552989334) anchors with a helper key: result failure, err: .release.yml: unknown key "x-common", the keys are: branches, types, rules, breaking, tag-format, floating-tags, changel
+2026-12-19 18:21:33 E20 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553084773) 
+2026-12-19 18:22:32 E21 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553203363) 
+2026-12-19 18:23:19 E22 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553296180) duplicate key: result failure tags latest v1 v1.2 v1.2.3 err: .release.yml: invalid YAML: Map keys must be unique at line 2, column 1:
+2026-12-19 18:23:51 E23 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553369014) err: Branch "main" not found in branches: []
+2026-12-19 18:24:36 E24 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50553422595) conclusion success, expected failure;log lacks /1 to 3 release branches/; 
+2026-12-19 18:25:29 F01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553494904) 
+2026-12-19 18:26:16 F02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553581806) 
+2026-12-19 18:27:17 F03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553650443) notes: ## [1.2.4](https://github.com/agilecustoms/release-test/compare/v1.2.3...v1.2.4) (2026-12-19)  
+2026-12-19 18:28:20 F04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553744859) 
+2026-12-19 18:29:07 F05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553839359) 
+2026-12-19 18:30:15 F06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50553906308) 
+2026-12-19 18:31:02 F07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554022675) 
+2026-12-19 18:32:11 F08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554103748) order with fix listed first in .release.yml: ### Features ### Bug Fixes (types merged into built-in order?)
+2026-12-19 18:32:59 F09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554218487) 
+2026-12-19 18:33:46 F10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554296082) breaking: patch + feat!: -> Release version v1.2.4 [skip ci] (feat type itself is minor: which wins?)
+2026-12-19 18:34:31 F11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554372182) 
+2026-12-19 18:35:18 F12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554447389) 
+2026-12-19 18:36:04 F13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554524547) 
+2026-12-19 18:36:57 F14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554600654) 
+2026-12-19 18:37:32 F15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554673488) err: .release.yml: rules[0].scope: expected a non-empty string, got nothing
+2026-12-19 18:38:16 F16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554721462) rule release:false: result failure head add release workflow err: Unable to generate new version, please check PR commits' messages (or aggregated message if used squ
+2026-12-19 18:39:14 F17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554786382) rule on unknown type: result success head Release version v1.3.0 [skip ci]
+2026-12-19 18:40:03 F18 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554877568) result success head Release version v1.3.0 [skip ci] notes: ### Features * y ([147fba8](https://github.com/agilecustoms/release-test/commit/147fba80c3b610aada7b0c92f7517afa17f899d5)) 
+2026-12-19 18:40:51 F19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50554956149) header: ## [1.2.4](https://github.com/agilecustoms/release-test/compare/v1.2.3...v1.2.4) (2026-12-19)
+2026-12-19 18:41:49 G01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555031585) 
+2026-12-19 18:42:35 G02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555123724) 
+2026-12-19 18:43:22 G03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555198123) first lines: # Changelog||## [1.2.4](https://github.com/agilecustoms/release-test/compare/v1.2.3...v1.2.4) (2026-12-19)|
+2026-12-19 18:43:57 G04 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50555268473) conclusion failure, expected success;docs/CHANGELOG.md lacks /1\.2\.4/; 
+2026-12-19 18:44:53 G05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555319553) 
+2026-12-19 18:45:50 G06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555406303) 
+2026-12-19 18:46:36 G07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555499890) ignored changelog: result failure, committed: no
+2026-12-19 18:47:21 G08 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50555565368) conclusion failure, expected success; 
+2026-12-19 18:47:28 G09 pass covered by D01: explicit version leaves no CHANGELOG.md
+2026-12-19 18:48:09 G10 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50555640574) conclusion failure, expected success;docs/change log.md lacks /1\.2\.4/; 
+2026-12-19 18:48:54 G11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555709322) path outside repo: result failure err: Process completed with exit code 128.; log mentions outside.md: 3
+2026-12-19 18:49:00 H01 pass covered by A01: v1.2.4, v1.2, v1, latest on the release commit
+2026-12-19 18:50:28 H02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555853748) 
+2026-12-19 18:51:17 H03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50555935053) 
+2026-12-19 18:52:50 H04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556008423) 
+2026-12-19 18:53:40 H05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556154411) v-tags exist, format release-: result success tags: latest release-1 release-1.0 release-1.0.0 v1 v1.2 v1.2.3 (first release under the new format?)
+2026-12-19 18:54:23 H06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556240644) 
+2026-12-19 18:55:21 H07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556294921) suffix format: result success tags: latest v1-x v1.2-x v1.2.3-x v1.2.4-x err: 
+2026-12-19 18:56:09 H08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556385308) 
+2026-12-19 18:56:56 H09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556454649) 
+2026-12-19 18:58:19 H10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556528078) git_tags/tags in log:  1.2.4 1.2 1 main
+2026-12-19 18:59:06 H11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556644617) 
+2026-12-19 19:00:06 H12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556717303) 
+2026-12-19 19:00:16 H13 pass covered by A01 (App bypasses the ~ALL tag ruleset) and A12/A10 (no bypass: atomic rejection)
+2026-12-19 19:01:11 H14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556824235) branch named latest exists: result success err: 
+2026-12-19 19:02:14 I01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50556935963) channel output: 
+2026-12-19 19:03:31 I02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557040525) 
+2026-12-19 19:04:13 I03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557165787) err: The release 2.0.0 on branch 1.x.x cannot be published as it is out of range >=1.5.5 <2.0.0
+2026-12-19 19:05:05 I04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557231179) 
+2026-12-19 19:05:58 I05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557320550) 
+2026-12-19 19:06:38 I06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557405269) support branch is outside the release env policy: App secret unavailable -> result failure err: Process completed with exit code 1.
+2026-12-19 19:07:39 I07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557461927) 
+2026-12-19 19:08:26 I08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557564102) main and 1.x.x both at 1.2.3: result failure head add release workflow err: The release 1.2.4 on branch 1.x.x cannot be published as it is out of range >=1.2.3 <1.2.3
+2026-12-19 19:09:05 I09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557629213) 3.x.x above main: result failure head add release workflow err: The release 2.1.1 on branch 3.x.x cannot be published as it is out of range >=3.0.0 <2.1.0
+2026-12-19 19:09:54 I10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557685267) tags: latest v1 v1.2 v1.2.3 v2.0.0-beta.1
+2026-12-19 19:11:17 I11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557818699) 
+2026-12-19 19:12:14 I12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557899630) tags: latest v1 v1.2 v1.2.3 v2.0.0-next.1
+2026-12-19 19:13:04 I13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50557984237) 
+2026-12-19 19:14:41 I14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558133800) 
+2026-12-19 19:16:09 I15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558271971) channel change only: result failure head Release version v2.0.0-beta.1 [skip ci] err: Process completed with exit code 1.
+2026-12-19 19:16:47 I16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558349452) 
+2026-12-19 19:19:09 I17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558545444) changelog entries: ## [2.0.0](https://github.com/|## [2.0.0-beta.2](https://gith|## [2.0.0-beta.1](https://gith|
+2026-12-19 19:20:49 I18 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558627901) 
+2026-12-19 19:22:25 I19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558847697) 
+2026-12-19 19:23:05 I20 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558927049) 
+2026-12-19 19:23:43 I21 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50558985624) slash branch: result failure; reached version: ; err: Process completed with exit code 1.
+2026-12-19 19:24:34 I22 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559045977) next behind main: result success head Release version v1.2.4-beta.1 [skip ci] err: 
+2026-12-19 19:25:24 I23 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559122464) second release branch stable (no token, so fails at GH token, version in log):  channel 
+2026-12-19 19:26:10 I24 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559196952) prerelease on main only: result failure head add release workflow err: There must be 1 to 3 release branches (not maintenance, not prerelease), found 0: []
+2026-12-19 19:26:45 J01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559263226) 
+2026-12-19 19:27:18 J02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559316236) 
+2026-12-19 19:28:03 J03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559366385) 
+2026-12-19 19:28:37 J04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559433925) 
+2026-12-19 19:29:10 J05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559486329) 
+2026-12-19 19:29:17 J06 pass covered by J01: no token, release-gh default true
+2026-12-19 19:29:48 J07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559540474) dev-release on main w/o prefix: result success version OUT version=main; tags latest v1 v1.2 v1.2.3
+2026-12-19 19:30:22 J08 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50559598217) log has /Setup Java/; 
+2026-12-19 19:31:06 J09 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50559660867) log has /^[^#]*PRE-PUBLISH-RAN$/; 
+2026-12-19 19:31:50 J10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559738984) 
+2026-12-19 19:32:35 J11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559808667) 
+2026-12-19 19:33:19 J12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559882588) 
+2026-12-19 19:34:04 J13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50559951747) special chars: result success output OUT version=feature-ABC_1.2#x git-tag=feature-ABC_1.2#x
+2026-12-19 19:34:48 J14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560023225) summary lines in log: 2
+2026-12-19 19:35:22 J15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560088202) 
+2026-12-19 19:35:29 J16 skip not reachable in CI: a run always has a remote branch
+2026-12-19 19:36:02 K01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560151268) 
+2026-12-19 19:36:46 K02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560207040) 
+2026-12-19 19:37:31 K03 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50560272463) log has /configure-aws-credentials/; 
+2026-12-19 19:38:22 K04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560349106) dry-run on pull_request: result failure err: Process completed with exit code 1.
+2026-12-19 19:38:56 K05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560421635) dry-run, nothing to release: result failure err: Unable to generate new version, please check PR commits' messages (or aggregated message if used sqush commits)
+2026-12-19 19:39:30 K06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560474976) 
+2026-12-19 19:39:37 K07 pass covered by K01: outputs version and git-tag set
+2026-12-19 19:40:18 L01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560529943) 
+2026-12-19 19:41:16 L02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560610469) 
+2026-12-19 19:42:03 L03 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50560701961) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 19:43:22 L04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560774106) 
+2026-12-19 19:44:08 L05 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50560898729) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/;mod-a/pom.xml lacks /<version>1.2.4</version>/;mod-b/pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 19:44:54 L06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50560970221) 
+2026-12-19 19:45:41 L07 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50561047089) 2 lines rewritten to 1.2.4 (tool.other.version overwritten); 
+2026-12-19 19:46:38 L08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561128667) 
+2026-12-19 19:47:36 L09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561216475) 
+2026-12-19 19:48:35 L10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561309255) 
+2026-12-19 19:49:33 L11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561394137) subdirectory manifests are not updated
+2026-12-19 19:50:19 L12 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50561483060) conclusion failure, expected success;package.json lacks /"version": "1.2.4"/;pom.xml lacks /<version>1.2.4</version>/;pyproject.toml lacks /^version = "1.2.4"/;uv.lock lacks /version = "1.2.4"/; 
+2026-12-19 19:51:26 L13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561556484) package.json w/o version: result success; file now: {"name":"x","private":true,"version":"1.2.4"}
+2026-12-19 19:52:12 L14 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50561666368) conclusion failure, expected success;package.json lacks /"version": "2.0.0-beta.1"/;pom.xml lacks /<version>2.0.0-beta.1</version>/;pyproject.toml lacks /version = "2.0.0-beta.1"/; uv.lock: version = "1.2.3" (PEP 440 normalizes to 2.0.0b1?)
+2026-12-19 19:53:09 L15 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50561736892) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 19:53:55 L16 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50561820638) conclusion failure, expected success;log has /Restore maven cache/; 
+2026-12-19 19:54:41 M01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561890765) 
+2026-12-19 19:55:53 M02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50561961687) 
+2026-12-19 19:57:15 M03 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50562072893) conclusion failure, expected success; new files from the script are not committed (git add -u)
+2026-12-19 19:58:01 M04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562174481) 
+2026-12-19 19:58:58 M05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562242045) 
+2026-12-19 19:59:45 M06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562322611) 
+2026-12-19 20:00:32 M07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562389660) 
+2026-12-19 20:01:41 M08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562476647) 
+2026-12-19 20:02:28 N01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562590744) 
+2026-12-19 20:02:38 N02 pass covered by I10: prerelease flag on the GH release
+2026-12-19 20:04:11 N03 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50562736350) GH latest release is v1.5.6 after maintenance v1.5.6; 
+2026-12-19 20:05:03 N04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562836833) 
+2026-12-19 20:05:52 N05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50562918782) pre-existing GH release v1.2.4 elsewhere: result failure, head Release version v1.2.4 [skip ci], v1.2.4 now on head: yes, err: Process completed with exit code 1.
+2026-12-19 20:07:18 N06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563048678) notes  chars: result failure err: Process completed with exit code 1.
+2026-12-19 20:07:26 N07 pass covered by C01: version-bump w/o conventional commits creates no GH release
+2026-12-19 20:08:17 O01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563131555) 
+2026-12-19 20:10:08 O02 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50563255416) no 'changed during release' message; first run https://github.com/agilecustoms/release-test/actions/runs/50563219937
+2026-12-19 20:10:17 O03 pass covered by O02: the newer run releases both commits as v1.2.4
+2026-12-19 20:10:58 O04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563399804) caller change committed in the release commit: 1
+2026-12-19 20:11:06 O05 pass covered by A01: Release version v1.2.4 [skip ci] commit, and no follow-up run
+2026-12-19 20:11:47 O06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563464433) release commit author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>, committer: github-actions[bot]
+2026-12-19 20:11:55 O07 pass covered by I10: channel note on the prerelease tag
+2026-12-19 20:13:11 O08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563598568) explicit 2.0.0-beta.3 then auto on next: result success head Release version v2.0.0-beta.1 [skip ci] err: 
+2026-12-19 20:14:08 O09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563677378) 
+2026-12-19 20:14:55 P01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563765514) 
+2026-12-19 20:15:39 P02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563835174) 
+2026-12-19 20:16:31 P03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563916368) keys: release-test/1.2.4/app.txt release-test/1.2/app.txt release-test/1/app.txt release-test/latest/app.txt
+2026-12-19 20:17:33 P04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50563994648) 
+2026-12-19 20:18:26 P05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564091086) tagging: Release false
+2026-12-19 20:19:10 P06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564168150) 
+2026-12-19 20:20:12 P07 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50564241905) conclusion failure, expected success;ECR tags: ; 
+2026-12-19 20:21:03 P08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564344971) no local image: err Process completed with exit code 1.; log: 
+2026-12-19 20:21:37 P09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564422065) 
+2026-12-19 20:22:29 P10 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50564480956) conclusion failure, expected success;CodeArtifact versions: ;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 20:23:31 P11 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50564559915) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 20:24:33 P12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564650821) aws-codeartifact-maven: banana -> result failure, published: , validation error: Process completed with exit code 127.
+2026-12-19 20:25:07 P13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564742344) 
+2026-12-19 20:25:53 P18 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564794540) private package:   app-private-key: ***
+2026-12-19 20:26:54 P20 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564869114) aws-ecr: TRUE -> result failure, ECR tags: [], login step ran: 2
+2026-12-19 20:28:30 Q01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50564951699) 
+2026-12-19 20:30:03 Q02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50565094083) attempt1 failure; rerun failure; tags latest v1 v1.2 v1.2.3 v1.2.4; head Release version v1.2.4 [skip ci]; GH releases ; rerun err: Commits were pushed to 'main' while this release was running, so nothing was pushed (no release commit, no tags). The workflow run for the newer commit should r
+2026-12-19 20:31:32 Q03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50565227082) re-run of a successful release: failure; tags latest v1 v1.2 v1.2.3 v1.2.4; head Release version v1.2.4 [skip ci]; err Commits were pushed to 'main' while this release was running, so nothing was pushed (no release commit, no tags). The workflow run for the newer commit should r
+2026-12-19 20:32:36 Q04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50565383714) run1 failure run2 success tags latest v1 v1.2 v1.2.3 v1.2.4 head Release version v1.2.4 [skip ci]
+2026-12-19 20:34:24 Q05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50565483166) serialized: run1 failure run2 success tags latest v1 v1.2 v1.2.3 v1.2.4
+2026-12-19 20:35:21 R01 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50565631297) log lacks /SUMMARY\| ### Released 1\.2\.4$/; 
+2026-12-19 20:36:20 R02 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50565722344) log lacks /SUMMARY\| v=1\.2\.4 again 1\.2\.4$/; 
+2026-12-19 20:37:07 R03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50565807298) 
+2026-12-19 20:38:04 R04 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50565881407) log lacks /SUMMARY\| x \$\(id\) `whoami` 1\.2\.4$/; 
+2026-12-19 20:38:13 R05 pass covered by A01: outputs 1.2.4 v1.2.4
+2026-12-19 20:38:16 R06 pass covered by J01: outputs feature-login on dev-release
+2026-12-19 20:38:19 R07 pass covered by H04: outputs 1.2.4 1.2.4 with bare tag format
+2026-12-19 20:41:19 B20 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50566196114) head commit: Release version v1.5.1 [skip ci]; tags: latest v1 v1.2 v1.2.3 v1.5 v1.5.0 v1.5.1
+2026-12-19 20:42:07 G10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566268722) 
+2026-12-19 20:42:54 M03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566337074) new files from the script are not committed (git add -u)
+2026-12-19 20:43:46 P07 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50566410268) conclusion failure, expected success;ECR tags: ; 
+2026-12-19 20:44:41 L03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566477689) 
+2026-12-19 20:45:39 L05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566562083) 
+2026-12-19 20:46:40 L12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566656670) 
+2026-12-19 20:47:49 L14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566746338) uv.lock: version = "2.0.0b1" (PEP 440 normalizes to 2.0.0b1?)
+2026-12-19 20:48:47 L15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50566848963) 
+2026-12-19 20:49:55 L16 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50566931031) log has /Restore maven cache/; 
+2026-12-19 20:51:20 P10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50567037425) 
+2026-12-19 20:52:32 P11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50567163546) 
+2026-12-19 21:09:29 P07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50568686539) 
+2026-12-19 22:24:33 A17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50575392034) error: An unexpected error occurred during the release process. Please check the logs for more details
+2026-12-19 22:28:29 G04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50575706322) 
+2026-12-19 22:32:01 A17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50576050395) error: An unexpected error occurred during the release process. Please check the logs for more details
+2026-12-19 22:32:49 A19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50576104470) error: Branch "HEAD" not found in branches: ["+([0-9])?(.{+([0-9]),x}).x","main",{"name":"next","prerelease":"beta"}]
+2026-12-19 22:35:03 A17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50576301542) error: /home/runner/work/release-test/release-test is not a git repository: run actions/checkout before agilecustoms/release
+2026-12-19 22:35:51 A19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50576370031) error: The workflow runs on a tag or a commit (detached HEAD), a release needs a release branch (see key branches of the configuration)
+2026-12-19 22:46:54 C01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577319039) head: add release workflow
+2026-12-19 22:47:46 C02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577384461) head: add release workflow
+2026-12-19 22:48:33 C08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577455533) head: add release workflow tags: latest v1 v1.2 v1.2.3 v1.2.4
+2026-12-19 22:49:19 G08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577519172) 
+2026-12-19 22:50:04 G10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577579818) 
+2026-12-19 22:51:02 L07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577646524) 
+2026-12-19 22:52:27 N03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50577783481) 
+2026-12-19 22:53:31 L03 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50577858217) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 22:54:16 L05 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50577934018) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/;mod-a/pom.xml lacks /<version>1.2.4</version>/;mod-b/pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 22:55:01 L12 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50577994611) conclusion failure, expected success;package.json lacks /"version": "1.2.4"/;pom.xml lacks /<version>1.2.4</version>/;pyproject.toml lacks /^version = "1.2.4"/;uv.lock lacks /version = "1.2.4"/; 
+2026-12-19 22:55:57 L14 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578055965) conclusion failure, expected success;package.json lacks /"version": "2.0.0-beta.1"/;pom.xml lacks /<version>2.0.0-beta.1</version>/;pyproject.toml lacks /version = "2.0.0-beta.1"/; uv.lock: version = "1.2.3" (PEP 440 normalizes to 2.0.0b1?)
+2026-12-19 22:56:43 L15 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578131665) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 22:57:27 L16 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578188021) conclusion failure, expected success;log has /Restore maven cache/; 
+2026-12-19 22:58:27 P10 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578247107) conclusion failure, expected success;CodeArtifact versions: ;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 22:59:28 P11 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578323499) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 23:00:17 S01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50578399916) ECR on ubuntu-slim: err Process completed with exit code 1.; log: 
+2026-12-19 23:00:51 W01 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578476731) conclusion failure, expected success;head commit: add release workflow;no GH release v1.2.4;log lacks /SUMMARY\| ### Released 1\.2\.4 :pushpin:$/;log lacks /OUT version=1\.2\.4 /; 
+2026-12-19 23:01:25 W02 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578533735) conclusion failure, expected success;head commit: add release workflow;no GH release v1.2.4; 
+2026-12-19 23:01:59 W03 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578584991) conclusion failure, expected success;head commit: add release workflow;no GH release v1.2.4; 
+2026-12-19 23:02:33 W04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50578635232) caller config replaces the wrapper's input default: result failure err Unable to resolve action `agilecustoms/gha-release`, not found (company defaults belong inside the wrapper, not in an input default)
+2026-12-19 23:03:10 W05 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578686063) conclusion failure, expected success;S3 ; 
+2026-12-19 23:03:46 W06 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578740597) conclusion failure, expected success;log lacks /Dry run summary/; 
+2026-12-19 23:04:20 W07 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578787956) conclusion failure, expected success;tags: got [latest v1 v1.2 v1.2.3], expected [latest v1 v1.2 v1.2.3 v1.3 v1.3.0]; 
+2026-12-19 23:05:00 W08 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578841075) conclusion failure, expected success;tags: got [latest v1 v1.2 v1.2.3], expected [latest v1 v1.2 v1.2.3 v1.7 v1.7.0]; 
+2026-12-19 23:05:33 W09 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578900475) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-19 23:06:07 W10 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50578950855) conclusion failure, expected success;head commit: add release workflow;no GH release v2.0.0-beta.1; 
+2026-12-19 23:06:53 X01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579002576) 
+2026-12-19 23:07:44 X02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579075183) branch 1.x: result success head Release version v1.5.6 [skip ci] tags latest v1 v1.5 v1.5.5 v1.5.6 v2 v2.1 v2.1.0 err 
+2026-12-19 23:08:33 X03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579144920) channel output: CHANNEL: next
+2026-12-19 23:09:20 X04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579211193) channel 1 with bare tags: result success tags 1 1.2 1.2.3 2 2.0 2.0.0; tag 1 -> 6f838a5 head 6f838a5; GEN_GIT_TAGS: GEN_GIT_TAGS: 2.0.0 2.0 2 1
+2026-12-19 23:10:08 X05 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50579277055) channel tag overwrote release tag v1.2.3; channel = existing version tag v1.2.3: result success; v1.2.3 now -> 4f3212c (base fc88faf, head 4f3212c)
+2026-12-19 23:10:54 X06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579345728) floating-tags false + channel: tags latest v1 v1.2 v1.2.3 v1.2.4
+2026-12-19 23:11:52 X07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579413041) prerelease + floating false + channel beta: tags latest v1 v1.2 v1.2.3 v2.0.0-beta.1
+2026-12-19 23:12:39 X08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579499200) explicit prerelease on main: tags latest v1 v1.2 v1.2.3 v2.0.0-rc.1; GH releases []; latest -> 7fbdc64
+2026-12-19 23:13:14 X09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579563837) explicit version, release-gh default, no token: result failure err Process completed with exit code 1. (no GH release would be created anyway)
+2026-12-19 23:14:12 X10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579617690) version-bump w/o conventional commits, no token: result failure err Process completed with exit code 1.
+2026-12-19 23:15:08 X11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579694493) 
+2026-12-19 23:15:59 X12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579808708) dry-run + dev-release on non-feature branch: result failure err Process completed with exit code 1.
+2026-12-19 23:16:32 X13 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579857864) 
+2026-12-19 23:17:23 X14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579908008) 
+2026-12-19 23:18:26 X15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50579989408) maintenance entry placement: ## [1.5.6](h|## [2.1.0](x|## [1.5.5](x|
+2026-12-19 23:19:19 X16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580079039) 1.x.x while only v2.0.0-beta.1 exists: result failure head add release workflow err The release 1.2.4 on branch 1.x.x cannot be published as it is out of range >=1.2.3 <1.2.3
+2026-12-19 23:19:54 X17 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50580146974) conclusion failure, expected success;head commit: add release workflow; 
+2026-12-19 23:20:40 X18 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580196019) 
+2026-12-19 23:21:20 X19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580275568) err: The release 2.0.0 on branch 1.x.x cannot be published as it is out of range >=1.5.5 <2.0.0
+2026-12-19 23:22:39 X20 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580327511) 
+2026-12-19 23:23:26 X21 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580443380) 
+2026-12-19 23:24:06 X22 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580509190) 
+2026-12-19 23:24:51 X23 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580568326) config changelog:false + file title only: result success, CHANGELOG.md: # X, effective:   config: changelog: false|  aws-codeartifact-repository: maven|  dev-release: f
+2026-12-19 23:25:38 X24 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580637211) 
+2026-12-19 23:26:36 X25 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580705758) CHANGELOG is a new file: git add -u + explicit add of CHANGELOG_FILE
+2026-12-19 23:27:34 X26 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580787068) package.json committed as version: 9.9.9, for release v1.2.4 (no guard)
+2026-12-19 23:29:20 X27 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50580864762) history: Release version v1.2.4 [skip ci]|script commit|add release workflow|; v1.2.4 on head: yes
+2026-12-19 23:30:06 X28 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581001822) 
+2026-12-19 23:30:53 X29 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581072113) pre-publish-script is inlined with ${{ }} into the shell: code by design, never pass untrusted text
+2026-12-19 23:31:49 X30 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581146604) summary line: 
+2026-12-19 23:32:36 X31 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581230764) foreign repository url: result failure head add release workflow tags latest v1 v1.2 v1.2.3 err Unable to generate new version, please check PR commits' messages (or aggregated message if used sqush commits); notes link: 
+2026-12-19 23:34:22 X32 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581299365) 
+2026-12-19 23:34:57 X33 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581451076) invalid package.json: result failure err Failed to parse package.json
+2026-12-19 23:35:04 X34 pass covered by L01: version updated, npm-publish default false publishes nothing
+2026-12-19 23:35:34 X35 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581507091) 
+2026-12-19 23:36:47 X36 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50581558014) conclusion failure, expected success; duration 44s with pom.xml
+2026-12-19 23:37:32 X37 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581660333) private parent w/o CodeArtifact: 
+2026-12-19 23:37:38 X38 pass covered by O08: explicit prerelease on next then auto release
+2026-12-19 23:37:42 X39 pass covered by D01: explicit version, changelog default enabled, no CHANGELOG.md written
+2026-12-19 23:38:19 X40 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581724718) first release on next: result success head Release version v1.0.0-beta.1 [skip ci] tags v1.0.0-beta.1
+2026-12-19 23:38:57 X41 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581780877) first release on 1.x.x (no tags): result failure head add release workflow err The release 1.0.0 on branch 1.x.x cannot be published as it is out of range >=1.0.0 <1.0.0
+2026-12-19 23:39:52 X42 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581834661) format v -> bare with v-tags only: result success head Release version 1.2.4 [skip ci] tags 1 1.2 1.2.4 latest v1 v1.2 v1.2.3
+2026-12-19 23:40:42 X43 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581918846) existing unreachable v1.2.4: result failure; v1.2.4 now -> 00941db (side 00941db, head b3c8660)
+2026-12-19 23:41:44 X44 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50581995766) maintenance channel latest: result success; latest -> 4e2752f, v2.1.0 -> 80f2563
+2026-12-19 23:43:32 X45 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582164823) GH latest release: v1.2.4
+2026-12-19 23:44:22 X46 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582233129) 
+2026-12-19 23:45:45 X47 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582350167) 
+2026-12-19 23:46:32 X48 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582423712) 
+2026-12-19 23:47:17 X49 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50582484234) log lacks /SUMMARY\| ### Dry run/; 
+2026-12-19 23:48:14 X50 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582548729) footer-only breaking w/o type + version-bump on next: result success head Release version v2.0.0-beta.1 [skip ci]
+2026-12-19 23:49:02 X51 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582628212) config changed in the released range: result success tags latest r1 r1.0 r1.0.0 v1 v1.2 v1.2.3
+2026-12-19 23:50:01 X52 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582693947) 
+2026-12-19 23:50:24 X53 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50582776025) conclusion failure, expected success;.release.yml lacks /release-gh: true/; 
+2026-12-19 23:50:58 X54 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582808919) 
+2026-12-20 00:12:53 X55 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50582857786) next listed twice: result success head add release workflow err 
+2026-12-20 00:13:52 X56 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50584780729) 2.x.x ahead of main(1.2.3), feat!: result failure head add release workflow err The release 2.0.0 on branch 2.x.x cannot be published as it is out of range >=2.0.0 <1.2.3
+2026-12-20 00:14:43 X57 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50584843812) channel false on next: CHANNEL=CHANNEL: next (npm --tag would get it)
+2026-12-20 00:15:31 X58 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50584915502) channel false on main: CHANNEL='latest' -> npm publish --tag '' ?
+2026-12-20 00:16:24 X59 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50584993390) S3: release-test/1.2.4/app.txt
+2026-12-20 00:17:26 X60 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585068887) 
+2026-12-20 00:18:29 X61 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585160198) ECR tags: 1 1.2 1.2.4 main; git tags: latest v1 v1.2 v1.2.3 v1.2.4
+2026-12-20 00:19:33 X62 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585251923) ECR tags: 2.0.0-beta.1
+2026-12-20 00:21:12 X63 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585397787) dev-release ECR twice: run1 success run2 success tags feature-ecr; images 6
+2026-12-20 00:22:02 X64 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585493389) CodeArtifact w/o version update: result failure, published versions: [] for release v1.2.4
+2026-12-20 00:22:09 X65 blocked npm target not set up
+2026-12-20 00:22:12 X66 blocked npm target not set up
+2026-12-20 00:22:16 X67 blocked npm target not set up
+2026-12-20 00:22:19 X68 blocked npm target not set up (S3+ECR+Maven covered separately)
+2026-12-20 00:22:22 X69 blocked npm target not set up
+2026-12-20 00:23:09 X70 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585591240) empty s3/: result success keys [] err 
+2026-12-20 00:24:23 X71 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50585682744) log has /configure-aws-credentials/; 
+2026-12-20 00:25:10 X72 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50585771635) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/;package.json lacks /"version": "1.2.4"/; 
+2026-12-20 00:25:55 X73 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585837734) uv.lock w/o pyproject: result failure err Process completed with exit code 2.
+2026-12-20 00:26:51 X74 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585899378) 
+2026-12-20 00:27:36 X75 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50585977764) 
+2026-12-20 00:28:11 X76 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586038239) tag push trigger: err The workflow runs on a tag or a commit (detached HEAD), a release needs a release branch (see key branches of the configuration)
+2026-12-20 00:28:16 X77 pass covered by Q04: two runs on one branch
+2026-12-20 00:28:19 X78 skip no submodules
+2026-12-20 00:29:01 X79 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586089472) version with spaces: result success tags latest v1 v1.2 v1.2.3 v1.5 v1.5.0 err 
+2026-12-20 00:29:46 X80 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586150107) tab in config: err config input: invalid YAML: Tabs are not allowed as indentation at line 2, column 1:
+2026-12-20 00:30:41 X81 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586206821) 
+2026-12-20 00:32:03 X82 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586357824) 
+2026-12-20 00:33:02 X83 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586429650) CRLF lines: 5 of 14
+2026-12-20 00:35:24 X84 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50586625741) conclusion failure, expected success; 5000 commits: duration 34s
+2026-12-20 00:36:05 X85 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50586723392) conclusion failure, expected success;head commit: add release workflow; 
+2026-12-20 00:37:31 X86 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586826459) main after ff of next + fix: head Release version v2.0.0 [skip ci]; notes: * v2|* v2 ([639e405](https://github.com/agile|* on top ([9214b63](https://github.com/a|
+2026-12-20 00:38:20 X87 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586896798) breaking patch + rule minor + feat!: -> Release version v1.2.4 [skip ci]
+2026-12-20 00:39:14 X88 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50586966807) feat removed + feat!: result success head Release version v2.0.0 [skip ci] err 
+2026-12-20 00:40:00 X89 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587034728) footer only, no type: result success head Release version v2.0.0 [skip ci]
+2026-12-20 00:40:47 X90 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587100796) prefix w/o slash: branch featureX -> success
+2026-12-20 00:43:42 X85 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50587367185) conclusion failure, expected success;head commit: add release workflow; 
+2026-12-20 00:44:29 X53 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587415026) 
+2026-12-20 00:45:36 X71 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587477043) 
+2026-12-20 00:46:22 X49 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587577551) 
+2026-12-20 00:47:18 X36 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587638222) duration 34s with pom.xml
+2026-12-20 00:48:32 X72 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587717641) 
+2026-12-20 00:49:34 X85 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587838353) 
+2026-12-20 00:50:42 W01 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50587932370) log lacks /SUMMARY\| ### Released 1\.2\.4 :pushpin:$/; 
+2026-12-20 00:51:50 W02 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50587998628) 
+2026-12-20 00:52:36 W03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588093566) 
+2026-12-20 00:53:22 W04 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588157187) caller config replaces the wrapper's input default: result failure err Unable to generate new version, please check PR commits' messages (or aggregated message if used sqush commits) (company defaults belong inside the wrapper, not in an input default)
+2026-12-20 00:54:00 W05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588218025) 
+2026-12-20 00:54:43 W06 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588265629) 
+2026-12-20 00:55:28 W07 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588325461) 
+2026-12-20 00:56:14 W08 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588390749) 
+2026-12-20 00:57:11 W10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588450524) 
+2026-12-20 00:58:19 W09 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588524273) 
+2026-12-20 00:59:52 L03 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50588630632) 
+2026-12-20 01:05:25 L05 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50588736838) conclusion failure, expected success;pom.xml lacks /<version>1.2.4</version>/;mod-a/pom.xml lacks /<version>1.2.4</version>/;mod-b/pom.xml lacks /<version>1.2.4</version>/; 
+2026-12-20 01:06:21 L12 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589249628) 
+2026-12-20 01:07:30 L14 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589332332) uv.lock: version = "2.0.0b1" (PEP 440 normalizes to 2.0.0b1?)
+2026-12-20 01:08:45 L15 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589434670) 
+2026-12-20 01:09:42 L16 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50589538919) log has /Restore maven cache/; 
+2026-12-20 01:10:56 P10 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589623171) 
+2026-12-20 01:12:10 P11 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589738871) 
+2026-12-20 01:13:35 W01 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589883707) 
+2026-12-20 01:14:33 L05 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50589969215) 
+2026-12-20 01:15:30 L16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50590048591) 
+2026-12-20 08:49:20 B20 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50633363789) tags: latest v1 v1.2 v1.2.3 v1.2.4 v1.5.0

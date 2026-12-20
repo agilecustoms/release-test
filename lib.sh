@@ -74,7 +74,7 @@ workflow() {
     fi
     echo "jobs:"
     echo "  Release:"
-    echo "    runs-on: ${RUNS_ON:-ubuntu-latest}"
+    echo "    runs-on: ${RUNS_ON:-ubuntu-slim}"
     [ -n "$env_line" ] && echo "$env_line"
     echo "    permissions:"
     echo "      contents: ${CONTENTS:-read}"
@@ -184,6 +184,13 @@ expect_file() {
 }
 expect_no_file() { git cat-file -e "origin/$BRANCH:$1" 2>/dev/null && bad "$1 exists" || ok "$1 absent"; }
 expect_log() { echo "$RUN_LOG" | grep -qE -- "$1" && ok "log /$1/" || bad "log lacks /$1/"; }
+# expect_step <step display name> <outcome>: outcome (success, skipped, failure) of a step of the composite action
+expect_step() {
+  local id o
+  id=$(echo "$RUN_LOG" | grep -oE "start-action display=$1;id=[^]]+" | head -1 | sed 's/.*;id=//')
+  o=$(echo "$RUN_LOG" | grep -oE "end-action id=$id;outcome=[a-z]+" | head -1 | sed 's/.*outcome=//')
+  [ -n "$id" ] && [ "$o" = "$2" ] && ok "step '$1' $2" || bad "step '$1': ${o:-not found}, expected $2"
+}
 expect_no_log() { echo "$RUN_LOG" | grep -qE -- "$1" && bad "log has /$1/" || ok "log w/o /$1/"; }
 expect_gh_release() {
   local j; j=$(gh release view -R $REPO "$1" --json tagName,isPrerelease,body 2>/dev/null)

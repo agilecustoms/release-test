@@ -1,0 +1,22 @@
+[01:12:38] === W01
+[01:13:34] run 50589883707: success
+[01:13:35] ok: conclusion success
+[01:13:35] ok: release commit v1.2.4
+[01:13:35] ok: GH release v1.2.4
+[01:13:35] ok: step 'Summary' success
+[01:13:35] ok: log /SUMMARY: ### Released \$\{version\} :pushpin:/
+[01:13:35] ok: log /OUT version=1\.2\.4 /
+[01:13:35] === W01: pass
+visibility: PUBLIC
+[01:13:36] === L05
+[01:14:32] run 50589969215: success
+[01:14:33] ok: conclusion success
+[01:14:33] ok: pom.xml has /<version>1.2.4</version>/
+[01:14:33] ok: mod-a/pom.xml has /<version>1.2.4</version>/
+[01:14:33] ok: mod-b/pom.xml has /<version>1.2.4</version>/
+[01:14:33] === L05: pass
+[01:14:33] === L16
+[01:15:29] run 50590048591: success
+[01:15:30] ok: conclusion success
+[01:15:30] ok: step 'Restore maven cache' skipped
+[01:15:30] === L16: pass

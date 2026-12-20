@@ -1,4 +1,4 @@
-setup() { dist_cleanup; ecr_create; new_history; release_yml <<'Y'
+setup() { RUNS_ON=ubuntu-latest; dist_cleanup; ecr_create; new_history; release_yml <<'Y'
 branches: [{ name: main, channel: main }]
 Y
 commit "fix: a"; PRE_STEPS="$DOCKER_STEP"; WITH="$APP_WITH

@@ -1,0 +1,52 @@
+[22:52:27] === L03
+[22:53:31] run 50577858217: failure
+[22:53:31] FAIL: conclusion failure, expected success
+[22:53:31] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[22:53:31] ok: pom.xml.versionsBackup absent
+[22:53:31] === L03: fail
+[22:53:31] === L05
+[22:54:16] run 50577934018: failure
+[22:54:16] FAIL: conclusion failure, expected success
+[22:54:16] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[22:54:16] FAIL: mod-a/pom.xml lacks /<version>1.2.4</version>/
+[22:54:16] FAIL: mod-b/pom.xml lacks /<version>1.2.4</version>/
+[22:54:16] === L05: fail
+[22:54:16] === L12
+[22:55:00] run 50577994611: failure
+[22:55:01] FAIL: conclusion failure, expected success
+[22:55:01] FAIL: package.json lacks /"version": "1.2.4"/
+[22:55:01] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[22:55:01] FAIL: pyproject.toml lacks /^version = "1.2.4"/
+[22:55:01] FAIL: uv.lock lacks /version = "1.2.4"/
+[22:55:01] === L12: fail
+[22:55:01] === L14
+[22:55:56] run 50578055965: failure
+[22:55:57] FAIL: conclusion failure, expected success
+[22:55:57] FAIL: package.json lacks /"version": "2.0.0-beta.1"/
+[22:55:57] FAIL: pom.xml lacks /<version>2.0.0-beta.1</version>/
+[22:55:57] FAIL: pyproject.toml lacks /version = "2.0.0-beta.1"/
+[22:55:57] note: uv.lock: version = "1.2.3" (PEP 440 normalizes to 2.0.0b1?)
+[22:55:57] === L14: fail
+[22:55:57] === L15
+[22:56:42] run 50578131665: failure
+[22:56:42] FAIL: conclusion failure, expected success
+[22:56:42] ok: log /corretto|Corretto/
+[22:56:42] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[22:56:43] === L15: fail
+[22:56:43] === L16
+[22:57:26] run 50578188021: failure
+[22:57:27] FAIL: conclusion failure, expected success
+[22:57:27] FAIL: log has /Restore maven cache/
+[22:57:27] === L16: fail
+[22:57:27] === P10
+[22:58:24] run 50578247107: failure
+[22:58:25] FAIL: conclusion failure, expected success
+[22:58:25] FAIL: CodeArtifact versions: 
+[22:58:25] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[22:58:27] === P10: fail
+[22:58:27] === P11
+[22:59:24] run 50578323499: failure
+[22:59:25] FAIL: conclusion failure, expected success
+[22:59:26] ok: nothing published
+[22:59:26] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[22:59:28] === P11: fail

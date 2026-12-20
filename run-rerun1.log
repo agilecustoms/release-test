@@ -1,0 +1,29 @@
+[00:43:03] === X85
+error: could not apply e924901... fix: shared bug
+hint: After resolving the conflicts, mark them with
+hint: "git add/rm <pathspec>", then run
+hint: "git cherry-pick --continue".
+hint: You can instead skip this commit with "git cherry-pick --skip".
+hint: To abort and get back to the state before "git cherry-pick",
+hint: run "git cherry-pick --abort".
+hint: Disable this message with "git config set advice.mergeConflict false"
+[00:43:41] run 50587367185: failure
+[00:43:42] FAIL: conclusion failure, expected success
+[00:43:42] FAIL: head commit: add release workflow
+[00:43:42] === X85: fail
+[00:43:42] === X53
+[00:44:28] run 50587415026: success
+[00:44:28] ok: conclusion success
+[00:44:28] ok: .release.yml has /release-gh: true/
+[00:44:29] === X53: pass
+[00:44:29] === X71
+[00:45:35] run 50587477043: success
+[00:45:36] ok: conclusion success
+[00:45:36] ok: step 'Log in AWS' skipped
+[00:45:36] === X71: pass
+[00:45:36] === X49
+[00:46:21] run 50587577551: success
+[00:46:22] ok: conclusion success
+[00:46:22] ok: step 'Dry run summary' success
+[00:46:22] ok: step 'Summary' skipped
+[00:46:22] === X49: pass

@@ -1,0 +1,75 @@
+[20:40:35] === B20
+fatal: a branch named 'side' already exists
+[20:41:18] run 50566196114: success
+[20:41:19] ok: conclusion success
+[20:41:19] FAIL: head commit: Release version v1.5.1 [skip ci]
+[20:41:19] note: tags: latest v1 v1.2 v1.2.3 v1.5 v1.5.0 v1.5.1
+[20:41:19] === B20: fail
+[20:41:19] === G10
+[20:42:06] run 50566268722: success
+[20:42:07] ok: conclusion success
+[20:42:07] ok: docs/change log.md has /1\.2\.4/
+[20:42:07] === G10: pass
+[20:42:07] === M03
+[20:42:53] run 50566337074: success
+[20:42:54] ok: conclusion success
+[20:42:54] ok: new-file.txt absent
+[20:42:54] note: new files from the script are not committed (git add -u)
+[20:42:54] === M03: pass
+[20:42:54] === P07
+[20:43:43] run 50566410268: failure
+[20:43:43] FAIL: conclusion failure, expected success
+[20:43:44] FAIL: ECR tags: 
+[20:43:46] === P07: fail
+[20:43:46] === L03
+[20:44:40] run 50566477689: success
+[20:44:41] ok: conclusion success
+[20:44:41] ok: pom.xml has /<version>1.2.4</version>/
+[20:44:41] ok: pom.xml.versionsBackup absent
+[20:44:41] === L03: pass
+[20:44:41] === L05
+[20:45:38] run 50566562083: success
+[20:45:39] ok: conclusion success
+[20:45:39] ok: pom.xml has /<version>1.2.4</version>/
+[20:45:39] ok: mod-a/pom.xml has /<version>1.2.4</version>/
+[20:45:39] ok: mod-b/pom.xml has /<version>1.2.4</version>/
+[20:45:39] === L05: pass
+[20:45:39] === L12
+[20:46:38] run 50566656670: success
+[20:46:40] ok: conclusion success
+[20:46:40] ok: package.json has /"version": "1.2.4"/
+[20:46:40] ok: pom.xml has /<version>1.2.4</version>/
+[20:46:40] ok: pyproject.toml has /^version = "1.2.4"/
+[20:46:40] ok: uv.lock has /version = "1.2.4"/
+[20:46:40] === L12: pass
+[20:46:40] === L14
+[20:47:47] run 50566746338: success
+[20:47:48] ok: conclusion success
+[20:47:48] ok: package.json has /"version": "2.0.0-beta.1"/
+[20:47:48] ok: pom.xml has /<version>2.0.0-beta.1</version>/
+[20:47:48] ok: pyproject.toml has /version = "2.0.0-beta.1"/
+[20:47:48] note: uv.lock: version = "2.0.0b1" (PEP 440 normalizes to 2.0.0b1?)
+[20:47:49] === L14: pass
+[20:47:49] === L15
+[20:48:46] run 50566848963: success
+[20:48:47] ok: conclusion success
+[20:48:47] ok: log /corretto|Corretto/
+[20:48:47] ok: pom.xml has /<version>1.2.4</version>/
+[20:48:47] === L15: pass
+[20:48:47] === L16
+[20:49:54] run 50566931031: success
+[20:49:55] ok: conclusion success
+[20:49:55] FAIL: log has /Restore maven cache/
+[20:49:55] === L16: fail
+[20:49:55] === P10
+[20:51:16] run 50567037425: success
+[20:51:17] ok: conclusion success
+[20:51:18] ok: CodeArtifact 1.2.4
+[20:51:18] ok: pom.xml has /<version>1.2.4</version>/
+[20:51:20] === P10: pass
+[20:51:20] === P11
+[20:52:29] run 50567163546: success
+[20:52:30] ok: conclusion success
+[20:52:30] ok: nothing published
+[20:52:30] ok: pom.xml has /<version>1.2.4</version>/
+[20:52:32] === P11: pass

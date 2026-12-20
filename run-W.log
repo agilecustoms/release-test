@@ -1,0 +1,62 @@
+[00:49:53] === W01
+[00:50:40] run 50587932370: success
+[00:50:41] ok: conclusion success
+[00:50:41] ok: release commit v1.2.4
+[00:50:42] ok: GH release v1.2.4
+[00:50:42] FAIL: log lacks /SUMMARY\| ### Released 1\.2\.4 :pushpin:$/
+[00:50:42] ok: log /OUT version=1\.2\.4 /
+[00:50:42] === W01: fail
+[00:50:42] === W02
+[00:51:48] run 50587998628: success
+[00:51:49] ok: conclusion success
+[00:51:49] ok: release commit v1.2.4
+[00:51:50] ok: GH release v1.2.4
+[00:51:50] ok: prerelease=false
+[00:51:50] ok: notes /### Dependencies/
+[00:51:50] === W02: pass
+[00:51:50] === W03
+[00:52:35] run 50588093566: success
+[00:52:35] ok: conclusion success
+[00:52:35] ok: release commit v1.2.4
+[00:52:36] ok: GH release v1.2.4
+[00:52:36] ok: prerelease=false
+[00:52:36] ok: notes /### Deps$/
+[00:52:36] === W03: pass
+[00:52:36] === W04
+[00:53:21] run 50588157187: failure
+[00:53:22] note: caller config replaces the wrapper's input default: result failure err Unable to generate new version, please check PR commits' messages (or aggregated message if used sqush commits) (company defaults belong inside the wrapper, not in an input default)
+[00:53:22] === W04: pass
+[00:53:22] === W05
+[00:53:56] run 50588218025: success
+[00:53:56] ok: conclusion success
+[00:53:57] ok: S3 release-test/feature-w05/app.txt
+[00:54:00] === W05: pass
+[00:54:00] === W06
+[00:54:43] run 50588265629: success
+[00:54:43] ok: conclusion success
+[00:54:43] ok: no release commit
+[00:54:43] ok: log /Dry run summary/
+[00:54:43] === W06: pass
+[00:54:43] === W07
+[00:55:27] run 50588325461: success
+[00:55:28] ok: conclusion success
+[00:55:28] ok: tags: latest v1 v1.2 v1.2.3 v1.3 v1.3.0
+[00:55:28] === W07: pass
+[00:55:28] === W08
+[00:56:12] run 50588390749: success
+[00:56:13] ok: conclusion success
+[00:56:14] ok: tags: latest v1 v1.2 v1.2.3 v1.7 v1.7.0
+[00:56:14] === W08: pass
+[00:56:14] === W10
+[00:57:09] run 50588450524: success
+[00:57:10] ok: conclusion success
+[00:57:10] ok: release commit v2.0.0-beta.1
+[00:57:11] ok: GH release v2.0.0-beta.1
+[00:57:11] ok: prerelease=true
+[00:57:11] === W10: pass
+[00:57:11] === W09
+[00:58:18] run 50588524273: success
+[00:58:19] ok: conclusion success
+[00:58:19] ok: pom.xml has /<version>1.2.4</version>/
+[00:58:19] === W09: pass
+visibility: PUBLIC

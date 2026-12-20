@@ -1,7 +1,7 @@
 # trigger pull_request
 setup() {
   new_history; commit "fix: a bug"; push_only main
-  git checkout -q -b pr-a04
+  git checkout -q -B pr-a04
   commit "feat: in PR"
   ON='pull_request:'
   ENVIRONMENT=''

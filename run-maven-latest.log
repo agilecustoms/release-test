@@ -1,0 +1,52 @@
+[00:58:20] === L03
+[00:59:52] run 50588630632: success
+[00:59:52] ok: conclusion success
+[00:59:52] ok: pom.xml has /<version>1.2.4</version>/
+[00:59:52] ok: pom.xml.versionsBackup absent
+[00:59:52] === L03: pass
+[00:59:52] === L05
+[01:05:24] run 50588736838: failure
+[01:05:25] FAIL: conclusion failure, expected success
+[01:05:25] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[01:05:25] FAIL: mod-a/pom.xml lacks /<version>1.2.4</version>/
+[01:05:25] FAIL: mod-b/pom.xml lacks /<version>1.2.4</version>/
+[01:05:25] === L05: fail
+[01:05:25] === L12
+[01:06:20] run 50589249628: success
+[01:06:21] ok: conclusion success
+[01:06:21] ok: package.json has /"version": "1.2.4"/
+[01:06:21] ok: pom.xml has /<version>1.2.4</version>/
+[01:06:21] ok: pyproject.toml has /^version = "1.2.4"/
+[01:06:21] ok: uv.lock has /version = "1.2.4"/
+[01:06:21] === L12: pass
+[01:06:21] === L14
+[01:07:29] run 50589332332: success
+[01:07:30] ok: conclusion success
+[01:07:30] ok: package.json has /"version": "2.0.0-beta.1"/
+[01:07:30] ok: pom.xml has /<version>2.0.0-beta.1</version>/
+[01:07:30] ok: pyproject.toml has /version = "2.0.0-beta.1"/
+[01:07:30] note: uv.lock: version = "2.0.0b1" (PEP 440 normalizes to 2.0.0b1?)
+[01:07:30] === L14: pass
+[01:07:30] === L15
+[01:08:44] run 50589434670: success
+[01:08:45] ok: conclusion success
+[01:08:45] ok: log /corretto|Corretto/
+[01:08:45] ok: pom.xml has /<version>1.2.4</version>/
+[01:08:45] === L15: pass
+[01:08:45] === L16
+[01:09:41] run 50589538919: success
+[01:09:42] ok: conclusion success
+[01:09:42] FAIL: log has /Restore maven cache/
+[01:09:42] === L16: fail
+[01:09:42] === P10
+[01:10:52] run 50589623171: success
+[01:10:53] ok: conclusion success
+[01:10:54] ok: CodeArtifact 1.2.4
+[01:10:54] ok: pom.xml has /<version>1.2.4</version>/
+[01:10:56] === P10: pass
+[01:10:56] === P11
+[01:12:06] run 50589738871: success
+[01:12:07] ok: conclusion success
+[01:12:08] ok: nothing published
+[01:12:08] ok: pom.xml has /<version>1.2.4</version>/
+[01:12:10] === P11: pass

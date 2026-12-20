@@ -1,0 +1,521 @@
+[22:59:28] === S01
+[23:00:14] run 50578399916: failure
+[23:00:15] ok: conclusion failure
+[23:00:15] ok: no release commit
+[23:00:15] note: ECR on ubuntu-slim: err Process completed with exit code 1.; log: 
+[23:00:17] === S01: pass
+[23:00:17] === W01
+[23:00:50] run 50578476731: failure
+[23:00:51] FAIL: conclusion failure, expected success
+[23:00:51] FAIL: head commit: add release workflow
+[23:00:51] FAIL: no GH release v1.2.4
+[23:00:51] FAIL: log lacks /SUMMARY\| ### Released 1\.2\.4 :pushpin:$/
+[23:00:51] FAIL: log lacks /OUT version=1\.2\.4 /
+[23:00:51] === W01: fail
+[23:00:51] === W02
+[23:01:24] run 50578533735: failure
+[23:01:25] FAIL: conclusion failure, expected success
+[23:01:25] FAIL: head commit: add release workflow
+[23:01:25] FAIL: no GH release v1.2.4
+[23:01:25] === W02: fail
+[23:01:25] === W03
+[23:01:58] run 50578584991: failure
+[23:01:59] FAIL: conclusion failure, expected success
+[23:01:59] FAIL: head commit: add release workflow
+[23:01:59] FAIL: no GH release v1.2.4
+[23:01:59] === W03: fail
+[23:01:59] === W04
+[23:02:32] run 50578635232: failure
+[23:02:33] note: caller config replaces the wrapper's input default: result failure err Unable to resolve action `agilecustoms/gha-release`, not found (company defaults belong inside the wrapper, not in an input default)
+[23:02:33] === W04: pass
+[23:02:33] === W05
+[23:03:07] run 50578686063: failure
+[23:03:08] FAIL: conclusion failure, expected success
+[23:03:09] FAIL: S3 
+[23:03:10] === W05: fail
+[23:03:10] === W06
+[23:03:45] run 50578740597: failure
+[23:03:46] FAIL: conclusion failure, expected success
+[23:03:46] ok: no release commit
+[23:03:46] FAIL: log lacks /Dry run summary/
+[23:03:46] === W06: fail
+[23:03:46] === W07
+[23:04:19] run 50578787956: failure
+[23:04:19] FAIL: conclusion failure, expected success
+[23:04:20] FAIL: tags: got [latest v1 v1.2 v1.2.3], expected [latest v1 v1.2 v1.2.3 v1.3 v1.3.0]
+[23:04:20] === W07: fail
+[23:04:20] === W08
+[23:04:58] run 50578841075: failure
+[23:04:59] FAIL: conclusion failure, expected success
+[23:05:00] FAIL: tags: got [latest v1 v1.2 v1.2.3], expected [latest v1 v1.2 v1.2.3 v1.7 v1.7.0]
+[23:05:00] === W08: fail
+[23:05:00] === W09
+[23:05:32] run 50578900475: failure
+[23:05:33] FAIL: conclusion failure, expected success
+[23:05:33] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[23:05:33] === W09: fail
+[23:05:33] === W10
+[23:06:06] run 50578950855: failure
+[23:06:07] FAIL: conclusion failure, expected success
+[23:06:07] FAIL: head commit: add release workflow
+[23:06:07] FAIL: no GH release v2.0.0-beta.1
+[23:06:07] === W10: fail
+[23:06:07] === X01
+[23:06:52] run 50579002576: success
+[23:06:53] ok: conclusion success
+[23:06:53] ok: tags: 1 1.2 1.2.3 1.2.4 latest
+[23:06:53] === X01: pass
+[23:06:53] === X02
+fatal: a branch named 'tmp-28099' already exists
+[23:07:43] run 50579075183: success
+[23:07:44] note: branch 1.x: result success head Release version v1.5.6 [skip ci] tags latest v1 v1.5 v1.5.5 v1.5.6 v2 v2.1 v2.1.0 err 
+[23:07:44] === X02: pass
+[23:07:44] === X03
+[23:08:32] run 50579144920: success
+[23:08:33] ok: conclusion success
+[23:08:33] ok: tags: latest v1 v1.2 v1.2.3 v2.0.0-beta.1
+[23:08:33] note: channel output: CHANNEL: next
+[23:08:33] === X03: pass
+[23:08:33] === X04
+[23:09:19] run 50579211193: success
+[23:09:20] note: channel 1 with bare tags: result success tags 1 1.2 1.2.3 2 2.0 2.0.0; tag 1 -> 6f838a5 head 6f838a5; GEN_GIT_TAGS: GEN_GIT_TAGS: 2.0.0 2.0 2 1
+[23:09:20] === X04: pass
+[23:09:20] === X05
+[23:10:07] run 50579277055: success
+[23:10:08] note: channel = existing version tag v1.2.3: result success; v1.2.3 now -> 4f3212c (base fc88faf, head 4f3212c)
+[23:10:08] FAIL: channel tag overwrote release tag v1.2.3
+[23:10:08] === X05: fail
+[23:10:08] === X06
+[23:10:53] run 50579345728: success
+[23:10:53] ok: conclusion success
+[23:10:54] note: floating-tags false + channel: tags latest v1 v1.2 v1.2.3 v1.2.4
+[23:10:54] === X06: pass
+[23:10:54] === X07
+[23:11:50] run 50579413041: success
+[23:11:51] ok: conclusion success
+[23:11:52] note: prerelease + floating false + channel beta: tags latest v1 v1.2 v1.2.3 v2.0.0-beta.1
+[23:11:52] === X07: pass
+[23:11:52] === X08
+[23:12:37] run 50579499200: success
+[23:12:38] ok: conclusion success
+[23:12:39] note: explicit prerelease on main: tags latest v1 v1.2 v1.2.3 v2.0.0-rc.1; GH releases []; latest -> 7fbdc64
+[23:12:39] === X08: pass
+[23:12:39] === X09
+[23:13:13] run 50579563837: failure
+[23:13:14] note: explicit version, release-gh default, no token: result failure err Process completed with exit code 1. (no GH release would be created anyway)
+[23:13:14] === X09: pass
+[23:13:14] === X10
+[23:14:11] run 50579617690: failure
+[23:14:12] note: version-bump w/o conventional commits, no token: result failure err Process completed with exit code 1.
+[23:14:12] === X10: pass
+[23:14:12] === X11
+[23:15:07] run 50579694493: failure
+[23:15:08] ok: conclusion failure
+[23:15:08] ok: log /config input: unknown key/
+[23:15:08] === X11: pass
+[23:15:08] === X12
+[23:15:58] run 50579808708: failure
+[23:15:59] note: dry-run + dev-release on non-feature branch: result failure err Process completed with exit code 1.
+[23:15:59] === X12: pass
+[23:15:59] === X13
+[23:16:31] run 50579857864: success
+[23:16:32] ok: conclusion success
+[23:16:32] ok: log /OUT version=feature-x13 git-tag=feature-x13$/
+[23:16:32] === X13: pass
+[23:16:32] === X14
+[23:17:22] run 50579908008: success
+[23:17:22] ok: conclusion success
+[23:17:22] ok: log /No changes to commit/
+[23:17:22] ok: v1.2.4 on 64b49b563b52b4bdaf2c47c255ba2229fb1e8ab0
+[23:17:23] ok: tags: latest v1 v1.2 v1.2.3 v1.2.4
+[23:17:23] ok: GH release v1.2.4
+[23:17:23] === X14: pass
+[23:17:23] === X15
+[23:18:25] run 50579989408: success
+[23:18:25] ok: conclusion success
+[23:18:26] note: maintenance entry placement: ## [1.5.6](h|## [2.1.0](x|## [1.5.5](x|
+[23:18:26] === X15: pass
+[23:18:26] === X16
+[23:19:19] run 50580079039: failure
+[23:19:19] note: 1.x.x while only v2.0.0-beta.1 exists: result failure head add release workflow err The release 1.2.4 on branch 1.x.x cannot be published as it is out of range >=1.2.3 <1.2.3
+[23:19:19] === X16: pass
+[23:19:19] === X17
+[23:19:53] run 50580146974: failure
+[23:19:54] FAIL: conclusion failure, expected success
+[23:19:54] FAIL: head commit: add release workflow
+[23:19:54] === X17: fail
+[23:19:54] === X18
+[23:20:38] run 50580196019: success
+[23:20:39] ok: conclusion success
+[23:20:39] ok: release commit v1.3.0-beta.1
+[23:20:40] === X18: pass
+[23:20:40] === X19
+[23:21:19] run 50580275568: failure
+[23:21:20] ok: conclusion failure
+[23:21:20] note: err: The release 2.0.0 on branch 1.x.x cannot be published as it is out of range >=1.5.5 <2.0.0
+[23:21:20] === X19: pass
+[23:21:20] === X20
+[23:22:38] run 50580327511: success
+[23:22:39] ok: conclusion success
+[23:22:39] ok: release commit v1.2.4
+[23:22:39] ok: GH release v1.2.4
+[23:22:39] ok: prerelease=false
+[23:22:39] ok: notes /### Docs/
+[23:22:39] === X20: pass
+[23:22:39] === X21
+[23:23:25] run 50580443380: failure
+[23:23:26] ok: conclusion failure
+[23:23:26] ok: log /Unable to generate new version/
+[23:23:26] === X21: pass
+[23:23:26] === X22
+[23:24:05] run 50580509190: failure
+[23:24:06] ok: conclusion failure
+[23:24:06] ok: log /not found in branches/
+[23:24:06] === X22: pass
+[23:24:06] === X23
+[23:24:51] run 50580568326: success
+[23:24:51] note: config changelog:false + file title only: result success, CHANGELOG.md: # X, effective:   config: changelog: false|  aws-codeartifact-repository: maven|  dev-release: f
+[23:24:51] === X23: pass
+[23:24:51] === X24
+[23:25:38] run 50580637211: success
+[23:25:38] ok: conclusion success
+[23:25:38] ok: A.md absent
+[23:25:38] ok: CHANGELOG.md absent
+[23:25:38] === X24: pass
+[23:25:38] === X25
+[23:26:35] run 50580705758: success
+[23:26:36] ok: conclusion success
+[23:26:36] ok: CHANGELOG.md has /EDITED BY SCRIPT/
+[23:26:36] note: CHANGELOG is a new file: git add -u + explicit add of CHANGELOG_FILE
+[23:26:36] === X25: pass
+[23:26:36] === X26
+[23:27:33] run 50580787068: success
+[23:27:34] ok: conclusion success
+[23:27:34] note: package.json committed as version: 9.9.9, for release v1.2.4 (no guard)
+[23:27:34] === X26: pass
+[23:27:34] === X27
+[23:29:17] run 50580864762: success
+[23:29:20] ok: conclusion success
+[23:29:20] note: history: Release version v1.2.4 [skip ci]|script commit|add release workflow|; v1.2.4 on head: yes
+[23:29:20] === X27: pass
+[23:29:20] === X28
+[23:30:06] run 50581001822: success
+[23:30:06] ok: conclusion success
+[23:30:06] ok: v1.2.4 on origin/main
+[23:30:06] === X28: pass
+[23:30:06] === X29
+[23:30:52] run 50581072113: success
+[23:30:53] ok: conclusion success
+[23:30:53] ok: log /INJECTED-42$/
+[23:30:53] note: pre-publish-script is inlined with ${{ }} into the shell: code by design, never pass untrusted text
+[23:30:53] === X29: pass
+[23:30:53] === X30
+[23:31:49] run 50581146604: success
+[23:31:49] ok: conclusion success
+[23:31:49] note: summary line: 
+[23:31:49] === X30: pass
+[23:31:49] === X31
+[23:32:34] run 50581230764: failure
+[23:32:36] note: foreign repository url: result failure head add release workflow tags latest v1 v1.2 v1.2.3 err Unable to generate new version, please check PR commits' messages (or aggregated message if used sqush commits); notes link: 
+[23:32:36] === X31: pass
+[23:32:36] === X32
+[23:34:21] run 50581299365: success
+[23:34:22] ok: conclusion success
+[23:34:22] ok: compare link
+[23:34:22] === X32: pass
+[23:34:22] === X33
+[23:34:56] run 50581451076: failure
+[23:34:57] note: invalid package.json: result failure err Failed to parse package.json
+[23:34:57] === X33: pass
+[23:34:57] === X34
+[23:35:04] note: covered by L01: version updated, npm-publish default false publishes nothing
+[23:35:04] === X34: pass
+[23:35:04] === X35
+[23:35:33] run 50581507091: success
+[23:35:33] ok: conclusion success
+[23:35:33] ok: log w/o /npm version/
+[23:35:33] ok: log w/o /npm publish --tag/
+[23:35:34] === X35: pass
+[23:35:34] === X36
+[23:36:45] run 50581558014: failure
+[23:36:46] FAIL: conclusion failure, expected success
+[23:36:47] note: duration 44s with pom.xml
+[23:36:47] === X36: fail
+[23:36:47] === X37
+[23:37:31] run 50581660333: failure
+[23:37:32] ok: conclusion failure
+[23:37:32] ok: no release commit
+[23:37:32] note: private parent w/o CodeArtifact: 
+[23:37:32] === X37: pass
+[23:37:32] === X38
+[23:37:38] note: covered by O08: explicit prerelease on next then auto release
+[23:37:38] === X38: pass
+[23:37:38] === X39
+[23:37:42] note: covered by D01: explicit version, changelog default enabled, no CHANGELOG.md written
+[23:37:42] === X39: pass
+[23:37:42] === X40
+[23:38:17] run 50581724718: success
+[23:38:19] note: first release on next: result success head Release version v1.0.0-beta.1 [skip ci] tags v1.0.0-beta.1
+[23:38:19] === X40: pass
+[23:38:19] === X41
+[23:38:57] run 50581780877: failure
+[23:38:57] note: first release on 1.x.x (no tags): result failure head add release workflow err The release 1.0.0 on branch 1.x.x cannot be published as it is out of range >=1.0.0 <1.0.0
+[23:38:57] === X41: pass
+[23:38:57] === X42
+[23:39:50] run 50581834661: success
+[23:39:52] note: format v -> bare with v-tags only: result success head Release version 1.2.4 [skip ci] tags 1 1.2 1.2.4 latest v1 v1.2 v1.2.3
+[23:39:52] === X42: pass
+[23:39:52] === X43
+[23:40:42] run 50581918846: failure
+[23:40:42] note: existing unreachable v1.2.4: result failure; v1.2.4 now -> 00941db (side 00941db, head b3c8660)
+[23:40:42] ok: existing tag kept
+[23:40:42] === X43: pass
+[23:40:43] === X44
+[23:41:43] run 50581995766: success
+[23:41:44] note: maintenance channel latest: result success; latest -> 4e2752f, v2.1.0 -> 80f2563
+[23:41:44] === X44: pass
+[23:41:44] === X45
+[23:42:56] run 50582086241: success
+[23:43:31] run 50582164823: success
+[23:43:32] ok: conclusion success
+[23:43:32] note: GH latest release: v1.2.4
+[23:43:32] === X45: pass
+[23:43:32] === X46
+[23:44:20] run 50582233129: success
+[23:44:21] ok: conclusion success
+[23:44:22] ok: no GH release
+[23:44:22] ok: note {"channels":["next"]}
+[23:44:22] === X46: pass
+[23:44:22] === X47
+[23:45:07] run 50582297824: success
+[23:45:44] run 50582350167: success
+[23:45:44] ok: conclusion success
+[23:45:44] ok: log /2\.0\.0-beta\.2/
+[23:45:45] ok: tags: latest v1 v1.2 v1.2.3 v2.0.0-beta.1
+[23:45:45] === X47: pass
+[23:45:45] === X48
+[23:46:31] run 50582423712: success
+[23:46:32] ok: conclusion success
+[23:46:32] === X48: pass
+[23:46:32] === X49
+[23:47:16] run 50582484234: success
+[23:47:17] ok: conclusion success
+[23:47:17] FAIL: log lacks /SUMMARY\| ### Dry run/
+[23:47:17] ok: log w/o /SUMMARY\| CUSTOM-X49/
+[23:47:17] === X49: fail
+[23:47:17] === X50
+[23:48:13] run 50582548729: success
+[23:48:14] note: footer-only breaking w/o type + version-bump on next: result success head Release version v2.0.0-beta.1 [skip ci]
+[23:48:14] === X50: pass
+[23:48:14] === X51
+[23:49:01] run 50582628212: success
+[23:49:02] note: config changed in the released range: result success tags latest r1 r1.0 r1.0.0 v1 v1.2 v1.2.3
+[23:49:02] === X51: pass
+[23:49:02] === X52
+[23:50:00] run 50582693947: success
+[23:50:00] ok: conclusion success
+[23:50:00] ok: release commit v1.2.4
+[23:50:01] === X52: pass
+[23:50:01] === X53
+[23:50:23] run 50582776025: failure
+[23:50:24] FAIL: conclusion failure, expected success
+[23:50:24] FAIL: .release.yml lacks /release-gh: true/
+[23:50:24] === X53: fail
+[23:50:24] === X54
+[23:50:57] run 50582808919: success
+[23:50:58] ok: conclusion success
+[23:50:58] ok: log /OUT version=feature-x54 git-tag=feature-x54$/
+[23:50:58] === X54: pass
+[23:50:58] === X55
+[00:01:24] run 50582857786: success
+[00:12:53] note: next listed twice: result success head add release workflow err 
+[00:12:53] === X55: pass
+[00:12:53] === X56
+[00:13:52] run 50584780729: failure
+[00:13:52] note: 2.x.x ahead of main(1.2.3), feat!: result failure head add release workflow err The release 2.0.0 on branch 2.x.x cannot be published as it is out of range >=2.0.0 <1.2.3
+[00:13:52] === X56: pass
+[00:13:52] === X57
+[00:14:42] run 50584843812: success
+[00:14:43] ok: conclusion success
+[00:14:43] note: channel false on next: CHANNEL=CHANNEL: next (npm --tag would get it)
+[00:14:43] === X57: pass
+[00:14:43] === X58
+[00:15:30] run 50584915502: success
+[00:15:31] ok: conclusion success
+[00:15:31] note: channel false on main: CHANNEL='latest' -> npm publish --tag '' ?
+[00:15:31] === X58: pass
+[00:15:31] === X59
+[00:16:19] run 50584993390: success
+[00:16:20] ok: conclusion success
+[00:16:21] note: S3: release-test/1.2.4/app.txt
+[00:16:24] === X59: pass
+[00:16:24] === X60
+[00:17:22] run 50585068887: success
+[00:17:23] ok: conclusion success
+[00:17:23] ok: S3 release-test/2.1/app.txt release-test/2/app.txt release-test/latest/app.txt
+[00:17:26] === X60: pass
+[00:17:26] === X61
+[00:18:25] run 50585160198: success
+[00:18:25] ok: conclusion success
+[00:18:27] note: ECR tags: 1 1.2 1.2.4 main; git tags: latest v1 v1.2 v1.2.3 v1.2.4
+[00:18:29] === X61: pass
+[00:18:29] === X62
+[00:19:28] run 50585251923: success
+[00:19:30] ok: conclusion success
+[00:19:30] note: ECR tags: 2.0.0-beta.1
+[00:19:33] === X62: pass
+[00:19:33] === X63
+[00:20:21] run 50585343811: success
+[00:21:07] run 50585397787: success
+[00:21:09] note: dev-release ECR twice: run1 success run2 success tags feature-ecr; images 6
+[00:21:12] === X63: pass
+[00:21:12] === X64
+[00:21:59] run 50585493389: failure
+[00:22:00] note: CodeArtifact w/o version update: result failure, published versions: [] for release v1.2.4
+[00:22:02] === X64: pass
+[00:22:02] === X65
+[00:22:09] note: npm target not set up
+[00:22:09] === X65: blocked
+[00:22:09] === X66
+[00:22:12] note: npm target not set up
+[00:22:12] === X66: blocked
+[00:22:12] === X67
+[00:22:16] note: npm target not set up
+[00:22:16] === X67: blocked
+[00:22:16] === X68
+[00:22:19] note: npm target not set up (S3+ECR+Maven covered separately)
+[00:22:19] === X68: blocked
+[00:22:19] === X69
+[00:22:22] note: npm target not set up
+[00:22:22] === X69: blocked
+[00:22:22] === X70
+[00:23:05] run 50585591240: success
+[00:23:07] note: empty s3/: result success keys [] err 
+[00:23:09] === X70: pass
+[00:23:09] === X71
+[00:24:18] run 50585682744: success
+[00:24:23] ok: conclusion success
+[00:24:23] FAIL: log has /configure-aws-credentials/
+[00:24:23] === X71: fail
+[00:24:23] === X72
+[00:25:10] run 50585771635: failure
+[00:25:10] FAIL: conclusion failure, expected success
+[00:25:10] FAIL: pom.xml lacks /<version>1.2.4</version>/
+[00:25:10] FAIL: package.json lacks /"version": "1.2.4"/
+[00:25:10] === X72: fail
+[00:25:10] === X73
+[00:25:54] run 50585837734: failure
+[00:25:55] note: uv.lock w/o pyproject: result failure err Process completed with exit code 2.
+[00:25:55] === X73: pass
+[00:25:55] === X74
+[00:26:50] run 50585899378: success
+[00:26:50] ok: conclusion success
+[00:26:50] ok: uv.lock has /version = "1.2.4"/
+[00:26:51] === X74: pass
+[00:26:51] === X75
+[00:27:36] run 50585977764: success
+[00:27:36] ok: conclusion success
+[00:27:36] ok: dist/index.js has /^built$/
+[00:27:37] === X75: pass
+[00:27:37] === X76
+[00:28:09] run 50586038239: failure
+[00:28:11] ok: conclusion failure
+[00:28:11] note: tag push trigger: err The workflow runs on a tag or a commit (detached HEAD), a release needs a release branch (see key branches of the configuration)
+[00:28:11] === X76: pass
+[00:28:11] === X77
+[00:28:16] note: covered by Q04: two runs on one branch
+[00:28:16] === X77: pass
+[00:28:16] === X78
+[00:28:19] note: no submodules
+[00:28:19] === X78: skip
+[00:28:19] === X79
+[00:28:59] run 50586089472: success
+[00:29:01] note: version with spaces: result success tags latest v1 v1.2 v1.2.3 v1.5 v1.5.0 err 
+[00:29:01] === X79: pass
+[00:29:01] === X80
+[00:29:45] run 50586150107: failure
+[00:29:46] ok: conclusion failure
+[00:29:46] note: tab in config: err config input: invalid YAML: Tabs are not allowed as indentation at line 2, column 1:
+[00:29:46] === X80: pass
+[00:29:46] === X81
+[00:30:41] run 50586206821: success
+[00:30:41] ok: conclusion success
+[00:30:41] ok: release commit v1.3.0
+[00:30:41] === X81: pass
+[00:30:41] === X82
+[00:31:27] run 50586305929: success
+[00:32:02] run 50586357824: success
+[00:32:03] ok: conclusion success
+[00:32:03] ok: release commit not in notes
+[00:32:03] ok: only new commits
+[00:32:03] === X82: pass
+[00:32:03] === X83
+[00:33:01] run 50586429650: success
+[00:33:02] ok: conclusion success
+[00:33:02] note: CRLF lines: 5 of 14
+[00:33:02] === X83: pass
+[00:33:02] === X84
+[00:35:23] run 50586625741: failure
+[00:35:24] FAIL: conclusion failure, expected success
+[00:35:24] note: 5000 commits: duration 34s
+[00:35:24] === X84: fail
+[00:35:24] === X85
+usage: git cherry-pick [--edit] [-n] [-m <parent-number>] [-s] [-x] [--ff]
+                       [-S[<keyid>]] <commit>...
+   or: git cherry-pick (--continue | --skip | --abort | --quit)
+
+    --quit                end revert or cherry-pick sequence
+    --continue            resume revert or cherry-pick sequence
+    --abort               cancel revert or cherry-pick sequence
+    --skip                skip current commit and continue
+    --[no-]cleanup <mode> how to strip spaces and #comments from message
+    -n, --no-commit       don't automatically commit
+    --commit              opposite of --no-commit
+    -e, --[no-]edit       edit the commit message
+    -s, --[no-]signoff    add a Signed-off-by trailer
+    -m, --[no-]mainline <parent-number>
+                          select mainline parent
+    --[no-]rerere-autoupdate
+                          update the index with reused conflict resolution if possible
+    --[no-]strategy <strategy>
+                          merge strategy
+    -X, --[no-]strategy-option <option>
+                          option for merge strategy
+    -S, --[no-]gpg-sign[=<key-id>]
+                          GPG sign commit
+    -x                    append commit name
+    --[no-]ff             allow fast-forward
+    --[no-]allow-empty    preserve initially empty commits
+    --[no-]allow-empty-message
+                          allow commits with empty messages
+    --[no-]keep-redundant-commits
+                          deprecated: use --empty=keep instead
+    --empty (stop|drop|keep)
+                          how to handle commits that become empty
+
+[00:36:04] run 50586723392: failure
+[00:36:05] FAIL: conclusion failure, expected success
+[00:36:05] FAIL: head commit: add release workflow
+[00:36:05] === X85: fail
+[00:36:05] === X86
+[00:36:53] run 50586777861: success
+[00:37:29] run 50586826459: success
+[00:37:30] ok: conclusion success
+[00:37:31] note: main after ff of next + fix: head Release version v2.0.0 [skip ci]; notes: * v2|* v2 ([639e405](https://github.com/agile|* on top ([9214b63](https://github.com/a|
+[00:37:31] === X86: pass
+[00:37:31] === X87
+[00:38:19] run 50586896798: success
+[00:38:20] note: breaking patch + rule minor + feat!: -> Release version v1.2.4 [skip ci]
+[00:38:20] === X87: pass
+[00:38:20] === X88
+[00:39:13] run 50586966807: success
+[00:39:13] note: feat removed + feat!: result success head Release version v2.0.0 [skip ci] err 
+[00:39:14] === X88: pass
+[00:39:14] === X89
+[00:39:59] run 50587034728: success
+[00:40:00] note: footer only, no type: result success head Release version v2.0.0 [skip ci]
+[00:40:00] === X89: pass
+[00:40:00] === X90
+[00:40:46] run 50587100796: success
+[00:40:47] note: prefix w/o slash: branch featureX -> success
+[00:40:47] === X90: pass

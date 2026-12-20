@@ -1,0 +1,6 @@
+[08:47:57] === B20
+[08:49:15] run 50633363789: success
+[08:49:17] ok: conclusion success
+[08:49:17] ok: release commit v1.2.4
+[08:49:19] note: tags: latest v1 v1.2 v1.2.3 v1.2.4 v1.5.0
+[08:49:20] === B20: pass
