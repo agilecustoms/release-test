@@ -1,0 +1,20 @@
+name: Release
+on:
+  pull_request:
+jobs:
+  Release:
+    runs-on: ubuntu-slim
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: release
+        uses: agilecustoms/release@next
+        with:
+          dry-run: true
+      - name: Outputs
+        if: always()
+        run: echo "OUT version=${{ steps.release.outputs.version }} git-tag=${{ steps.release.outputs.git-tag }}"
