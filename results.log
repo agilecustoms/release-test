@@ -459,3 +459,5 @@
 2026-12-20 14:23:51 P16 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50669120834) 
 2026-12-20 14:24:27 P17 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50669237866) conclusion failure, expected success;npm published: '', expected 1.1797794639.1;log lacks /Publishing to https://registry.npmjs.org/ with tag 1.x.x /; npm tag: 
 2026-12-20 14:25:21 P19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50669295176) NPM-VERSION 10.9.9, error: code ENEEDAUTH
+2026-12-20 14:47:59 P17 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50671611666) npm tag: with tag release-1.x.x
+2026-12-20 14:48:43 P19 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50671705311) NPM-VERSION 10.9.9, error: code ENEEDAUTH

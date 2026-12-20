@@ -1,0 +1,15 @@
+[14:47:04] === P17
+[14:47:58] run 50671611666: success
+[14:47:59] note: npm tag: with tag release-1.x.x
+[14:47:59] ok: conclusion success
+[14:47:59] ok: npm published 1.1797796029.1
+[14:47:59] ok: log /Publishing to https://registry.npmjs.org/ with tag release-1.x.x /
+[14:47:59] === P17: pass
+[14:47:59] === P19
+[14:48:43] run 50671705311: failure
+[14:48:43] note: NPM-VERSION 10.9.9, error: code ENEEDAUTH
+[14:48:43] ok: conclusion failure
+[14:48:43] ok: npm published 
+[14:48:43] ok: no release commit
+[14:48:43] ok: no tag
+[14:48:43] === P19: pass
