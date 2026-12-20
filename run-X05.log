@@ -1,0 +1,5 @@
+[12:35:54] === X05
+[12:36:51] run 50657651219: failure
+[12:36:52] note: channel = existing version tag v1.2.3: result failure; v1.2.3 now -> 9968b95 (base 9968b95, head ba25072)
+[12:36:52] ok: v1.2.3 kept
+[12:36:52] === X05: pass
