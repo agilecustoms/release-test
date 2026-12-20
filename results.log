@@ -447,3 +447,8 @@
 2026-12-20 13:15:51 X67 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50661813200) renamed package: result failure, npm published '', error: Process completed with exit code 1.
 2026-12-20 13:17:13 X68 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50661922522) 
 2026-12-20 13:19:24 X69 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50662074933) attempt 1: failure, ECR tags '1 1.1797790644 1.1797790644.1 latest', tag v1.1797790644.1 ''; attempt 2: success
+2026-12-20 13:35:55 X65 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50664020022) 
+2026-12-20 13:48:53 X69 fail [run](https://github.com/agilecustoms/release-test/actions/runs/50665260018) conclusion failure, expected success;log lacks /Ignore error 'version already exist' for run attempt 2/;ECR tags: ;head commit: add release workflow; attempt 1: failure, npm '1.1797792421.1', S3 keys of 1.1797792421.1: 1, ECR '', tag ''; attempt 2: failure
+2026-12-20 13:49:52 X91 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50665469344) npm fails first: result failure, error: Process completed with exit code 1.
+2026-12-20 14:06:29 X69 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50667123985) attempt 1: failure, npm '1.1797793469.1', S3 keys of 1.1797793469.1: 1, ECR '', tag ''; attempt 2: success
+2026-12-20 14:07:21 X92 pass [run](https://github.com/agilecustoms/release-test/actions/runs/50667372367) run 1 (https://github.com/agilecustoms/release-test/actions/runs/50667358936): failure, run 2: failure, npm published '1.1797793598.1', head: fix: b

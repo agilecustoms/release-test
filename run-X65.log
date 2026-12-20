@@ -1,0 +1,8 @@
+[13:35:11] === X65
+[13:35:54] run 50664020022: failure
+[13:35:55] ok: conclusion failure
+[13:35:55] ok: log /Error: npm-publish needs update-version-in-manifest: true/
+[13:35:55] ok: npm published 
+[13:35:55] ok: no release commit
+[13:35:55] ok: no tag v1.1797791719.1
+[13:35:55] === X65: pass

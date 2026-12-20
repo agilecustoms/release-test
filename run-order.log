@@ -1,0 +1,22 @@
+[13:46:53] === X69
+[13:48:09] run 50665260018: failure
+[13:48:47] rerun 50665260018: failure
+[13:48:48] note: attempt 1: failure, npm '1.1797792421.1', S3 keys of 1.1797792421.1: 1, ECR '', tag ''; attempt 2: failure
+[13:48:48] ok: attempt 1: npm and S3 published, ECR failed, no git tag
+[13:48:48] FAIL: conclusion failure, expected success
+[13:48:48] FAIL: log lacks /Ignore error 'version already exist' for run attempt 2/
+[13:48:48] ok: S3 1.1797792421.1
+[13:48:49] FAIL: ECR tags: 
+[13:48:49] FAIL: head commit: add release workflow
+[13:48:53] === X69: fail
+[13:48:53] === X91
+[13:49:48] run 50665469344: failure
+[13:49:48] note: npm fails first: result failure, error: Process completed with exit code 1.
+[13:49:48] ok: conclusion failure
+[13:49:48] ok: npm published 
+[13:49:49] ok: S3 empty
+[13:49:49] ok: ECR empty
+[13:49:50] ok: CodeArtifact empty
+[13:49:50] ok: no release commit
+[13:49:50] ok: no tag
+[13:49:52] === X91: pass

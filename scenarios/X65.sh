@@ -1,8 +1,9 @@
-# package.json keeps its version: the release must not publish another version than it tags
+# npm-publish with update-version-in-manifest false: fails right after the version generation, nothing published (F18)
 setup() { npm_history; release_yml <<'Y'
 update-version-in-manifest: false
 Y
 commit "fix: a"; WITH="$APP_WITH
 $NPM_WITH"; workflow; push main; wait_run; }
-check() { note "update-version-in-manifest false: result $CONCLUSION, release v$(npm_patch), package.json $NPM_BASE, npm published '$(npm_published)', error: $(first_error)"
-  expect_npm_published "$(npm_patch)"; }
+check() { expect_conclusion failure; expect_log 'Error: npm-publish needs update-version-in-manifest: true'
+  expect_npm_published ''; expect_no_release_commit
+  [ -z "$(tag_sha "v$(npm_patch)")" ] && ok "no tag v$(npm_patch)" || bad "tag v$(npm_patch) pushed"; }

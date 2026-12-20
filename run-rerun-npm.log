@@ -1,0 +1,18 @@
+[14:04:21] === X69
+[14:05:18] run 50667123985: failure
+[14:06:24] rerun 50667123985: success
+[14:06:25] note: attempt 1: failure, npm '1.1797793469.1', S3 keys of 1.1797793469.1: 1, ECR '', tag ''; attempt 2: success
+[14:06:25] ok: attempt 1: npm and S3 published, ECR failed, no git tag
+[14:06:25] ok: conclusion success
+[14:06:25] ok: log /Ignore error 'version already exist' for run attempt 2/
+[14:06:26] ok: S3 1.1797793469.1
+[14:06:26] ok: ECR 1.1797793469.1
+[14:06:26] ok: release commit v1.1797793469.1
+[14:06:29] === X69: pass
+[14:06:29] === X92
+[14:07:16] run 50667358936: failure
+[14:07:20] run 50667372367: failure
+[14:07:21] note: run 1 (https://github.com/agilecustoms/release-test/actions/runs/50667358936): failure, run 2: failure, npm published '1.1797793598.1', head: fix: b
+[14:07:21] ok: npm published 1.1797793598.1 once
+[14:07:21] ok: log /release the next version: explicit input version/
+[14:07:21] === X92: pass
