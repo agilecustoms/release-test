@@ -1,0 +1,6 @@
+{
+  "name": "@agilecustoms/release-test",
+  "version": "1.1797796087.0",
+  "repository": { "type": "git", "url": "git+https://github.com/agilecustoms/release-test.git" },
+  "publishConfig": { "access": "public" }
+}
